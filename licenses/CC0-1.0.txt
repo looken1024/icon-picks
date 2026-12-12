@@ -1,0 +1,5 @@
+CC0 1.0 Universal
+
+SPDX identifier: CC0-1.0
+
+Full text: https://spdx.org/licenses/CC0-1.0.html

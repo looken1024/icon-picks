@@ -1,0 +1,5 @@
+ISC License
+
+SPDX identifier: ISC
+
+Full text: https://spdx.org/licenses/ISC.html

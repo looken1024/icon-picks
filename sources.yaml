@@ -1,0 +1,31 @@
+defaults:
+  user_agent: "icon-picks-sync/1.0"
+  timeout: 25
+  retry: 2
+  workers: 8
+  license_allow:
+    - MIT
+    - ISC
+    - Apache-2.0
+    - CC0-1.0
+  license_attribution:
+    - CC-BY-4.0
+  max_per_source: 200000
+
+sources:
+  iconary:
+    enabled: true
+    base: "https://ai.dnbox.cn/icon/api.php"
+    catalog: "?action=catalog"
+    svg: "?action=svg&id={id}"
+
+  motucloud:
+    enabled: true
+    base: "https://api.motucloud.com"
+    sets: "/api/v1/sets"
+    set_json: "/api/{set}.json"
+
+  iconstash:
+    enabled: true
+    base: "https://iconstash.io"
+    libraries: "/api/v1/libraries.json"

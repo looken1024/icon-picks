@@ -1,0 +1,17 @@
+iconary:
+  ids:
+    - trash
+    - home
+    - user
+    - settings
+  categories: []
+  limit: 1000
+
+motucloud:
+  sets: []
+  set_limit: 40
+  limit: 80000
+
+iconstash:
+  libraries: []
+  limit: 150000

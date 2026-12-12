@@ -1,0 +1,8 @@
+raw/*/tmp/
+__pycache__/
+*.pyc
+sync-report.md
+staging.jsonl
+manifest.jsonl
+.DS_Store
+staging.json

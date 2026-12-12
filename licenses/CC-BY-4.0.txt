@@ -1,0 +1,7 @@
+Creative Commons Attribution 4.0 International
+
+SPDX identifier: CC-BY-4.0
+
+Full text: https://spdx.org/licenses/CC-BY-4.0.html
+
+Icons under this license are listed in ATTRIBUTION.md and require attribution.

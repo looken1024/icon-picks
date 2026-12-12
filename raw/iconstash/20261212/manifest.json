@@ -1,0 +1,52 @@
+[
+  {
+    "id": "lucide-alarm-clock",
+    "url": "https://lucide.dev/icons/alarm-clock",
+    "sha256": "85ce7ba812a0b9777b32edaa372252ac3dab12b9daf7d02bb56b25a10d1225bb"
+  },
+  {
+    "id": "lucide-activity",
+    "url": "https://lucide.dev/icons/activity",
+    "sha256": "8b706af2c91a7e0bab872a99ea885a6babf366f8060962189b98506dba799669"
+  },
+  {
+    "id": "lucide-alarm-clock-minus",
+    "url": "https://lucide.dev/icons/alarm-clock-minus",
+    "sha256": "de4412f354fbb3918b8024c4dde7f27d07c36dc8fd51e7596f4b62a1f5bf838a"
+  },
+  {
+    "id": "lucide-a-arrow-down",
+    "url": "https://lucide.dev/icons/a-arrow-down",
+    "sha256": "72ed930b108abefa21cfb4b5f310dcbe8867ad6c6b3545a34f30a8b4ebe88a37"
+  },
+  {
+    "id": "lucide-alarm-clock-check",
+    "url": "https://lucide.dev/icons/alarm-clock-check",
+    "sha256": "688fea24b02091091b10c9c151e84fcc6dde08fa056ab24761415de9608d02a1"
+  },
+  {
+    "id": "lucide-a-arrow-up",
+    "url": "https://lucide.dev/icons/a-arrow-up",
+    "sha256": "7c3a48314d1d4ff465001bd8ca3fcf4cb4629f2c6262894465bd42c4d6dd0281"
+  },
+  {
+    "id": "lucide-air-vent",
+    "url": "https://lucide.dev/icons/air-vent",
+    "sha256": "38e92f1ba31a9e44e48b91c5b6073de8385a7252ba75719727233f040b3b6d3a"
+  },
+  {
+    "id": "lucide-airplay",
+    "url": "https://lucide.dev/icons/airplay",
+    "sha256": "966e406361b386032b7322b6bc38bd1e315d0c869c632ef9eed1e472ea346607"
+  },
+  {
+    "id": "lucide-a-large-small",
+    "url": "https://lucide.dev/icons/a-large-small",
+    "sha256": "2f79c04965545748959952ca32d0ced3c519b56e1e8162b634eef8b9a6f5a901"
+  },
+  {
+    "id": "lucide-accessibility",
+    "url": "https://lucide.dev/icons/accessibility",
+    "sha256": "b6a09dc3d1f1ffb998b3a407087adaed979b6117e7c4f72020b12bcd2fa17b18"
+  }
+]

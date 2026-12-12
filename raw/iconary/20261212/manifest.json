@@ -1,0 +1,4312 @@
+[
+  {
+    "id": "copy-3",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=copy-3",
+    "sha256": "cd1d49183a9dd988e1abb270544ef2202027f32ca842b5ae32e322a06f90056e"
+  },
+  {
+    "id": "lib-eraser",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-eraser",
+    "sha256": "0c8df813dd75d2ec0ba177474286b17cdb0e4151290c66b3fd89e1485f57fc28"
+  },
+  {
+    "id": "home",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=home",
+    "sha256": "781934c5159b42017f4cf9eb3401a97773a8e487385fb2e780cd98060489170b"
+  },
+  {
+    "id": "lib-app-window",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-app-window",
+    "sha256": "f1d97cf6fc80e01bbb35724bf07457a26c0091e8d71e2c672a114cd63c0facb2"
+  },
+  {
+    "id": "trash",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=trash",
+    "sha256": "42d0a2af7506d012c68a981e27347d7fc37782a501c51c6334b8fa19aedb18ba"
+  },
+  {
+    "id": "star",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=star",
+    "sha256": "eaa16396d8a9f5cf3c69130ba1f4fb55f4bcc66256f36369774cce9cfc158edd"
+  },
+  {
+    "id": "lib-paintbrush",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-paintbrush",
+    "sha256": "778361732c9e5ace9ea58ece1c03e2da1b96e5eb1f81377b7c0a50d312ddb472"
+  },
+  {
+    "id": "key-round",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=key-round",
+    "sha256": "44e4ec36926e9bfbe4ef194177291ce5abeccdf15e8d729291c1135d7d22ed0c"
+  },
+  {
+    "id": "bell",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=bell",
+    "sha256": "704918bac209821a857f2a8516839b98340c5c85bf51e860ab1f1ad3620b886c"
+  },
+  {
+    "id": "lib-fingerprint",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-fingerprint",
+    "sha256": "4a73b20d822266805afff767bb89ac98dbe5d0a389d14b8fc2f15bc5f2c229f7"
+  },
+  {
+    "id": "lib-id-card-lanyard",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-id-card-lanyard",
+    "sha256": "93992d4a35b2181ce54fa15ee9b6e8469911e8ec0cdd2194c0b0032b39dcdf37"
+  },
+  {
+    "id": "send",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=send",
+    "sha256": "12a34bdc805d9f3963e84c3fd49bacb73c577ebd3ff3ebc2d5ec92d05dbb0b32"
+  },
+  {
+    "id": "lib-mails",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mails",
+    "sha256": "99493fcdb8c9c8170ef36831e88676639e7aa02f29e4bd7897217f8396f684aa"
+  },
+  {
+    "id": "server",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=server",
+    "sha256": "c2d558c6ef64c4a67f4732c2c83d71d9bbbd8df023d8aefaa58047232ba6fa6c"
+  },
+  {
+    "id": "wand-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=wand-2",
+    "sha256": "f7f5395c1d125848629db14040544a526981869c932722e8167f0b6bb21eda9e"
+  },
+  {
+    "id": "chart-line",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=chart-line",
+    "sha256": "3cf1161abc5f6778eac06bf21d196b331d545a60d904f350a11694b149084339"
+  },
+  {
+    "id": "lib-receipt",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-receipt",
+    "sha256": "873c8a97ceeb86878e8bd13b5caa39ddcfaefc1d74472cfbabbf541ac8405c20"
+  },
+  {
+    "id": "lib-qr-code",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-qr-code",
+    "sha256": "03b508148017d3dac658b04cd50c70a18a15ff79a41e4cb82ba4253f73c9ca50"
+  },
+  {
+    "id": "receipt-text",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=receipt-text",
+    "sha256": "d46c16b841f8bc02bb55ef43cd5fd76093f99514b25b620bbee4d531b1cf2750"
+  },
+  {
+    "id": "user",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=user",
+    "sha256": "fbe65b7dff8aeec12c54b00e1cd4aec91afcb15f83d8bc6cfc499e7770dee4e2"
+  },
+  {
+    "id": "lib-chart-pie",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-pie",
+    "sha256": "970671415cd9ebb41728001944cbb109bc2096fb1c0f94bf30a194b3efa34241"
+  },
+  {
+    "id": "file-text",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=file-text",
+    "sha256": "f5f357fbc43c4e8d34da12cc15afce0b23ffbe6dad37af0cffa767b438e7a8b1"
+  },
+  {
+    "id": "lib-chart-line",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-line",
+    "sha256": "03ebcd6b3b11c1d5f1406c734a1ca2d3500b823a4e737678508c222dd8562555"
+  },
+  {
+    "id": "ticket",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=ticket",
+    "sha256": "db8442cc0d17d8cf1c61baed9eb7fd54d6c2ab48b6ca9fca12d25f7fc21957d9"
+  },
+  {
+    "id": "lib-cpu",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cpu",
+    "sha256": "c93c9fa4ea78d85b9963ae8e88ea39836e09c340a80201338b3ed07313d3a9fd"
+  },
+  {
+    "id": "scroll-text",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=scroll-text",
+    "sha256": "c94ae6921daf944d9f79b3a67ccc0eb87198f0b5094859aa6b9c6f40581fefa1"
+  },
+  {
+    "id": "calendar-days",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=calendar-days",
+    "sha256": "42372629bdd8ffb42c8cd0d956d2c65c457f0238352deba7bcd01716078c6a10"
+  },
+  {
+    "id": "hard-drive",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=hard-drive",
+    "sha256": "385af8b57a37355e658b66dbd4be402a2eb90547f3579351e2aff982cf195031"
+  },
+  {
+    "id": "clipboard-list",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=clipboard-list",
+    "sha256": "ecaf5d4128dd9af3d841a5ddaca85e729a1437fc0756997dac86be293ebd6b1a"
+  },
+  {
+    "id": "lib-map-pinned",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-pinned",
+    "sha256": "b6b39ddf2c9472edb6d0e5b66f0761344b679b2ebe20b2da21c713f99102703d"
+  },
+  {
+    "id": "folder-open",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=folder-open",
+    "sha256": "92425f5c9b67d060c5069470482855874360f1696518151bb65de89afa136ed1"
+  },
+  {
+    "id": "lib-bone",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bone",
+    "sha256": "936e90565aec938e0f557f68a6ebca35b821d2287cc9b628fbc65025e5d4518c"
+  },
+  {
+    "id": "lib-graduation-cap",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-graduation-cap",
+    "sha256": "533560356971c9d7fe85405fd9547ddf905784314fa1ccae79b620c018a0aff5"
+  },
+  {
+    "id": "lib-dumbbell",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-dumbbell",
+    "sha256": "b97632712fb2199a61cb510fe2d9515968ba45b243b94a876b2a16bc569829fe"
+  },
+  {
+    "id": "check-3",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=check-3",
+    "sha256": "6ea82230f3514dbc8b2e62b845d2e049043dc8c3068f294c38291ee98f060f9b"
+  },
+  {
+    "id": "lib-pill-bottle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pill-bottle",
+    "sha256": "13bbf71cea1b92d24d00ca1c29cc12d868759f8b8128aaac0fd2bfff4b692982"
+  },
+  {
+    "id": "lib-scan-face",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scan-face",
+    "sha256": "4c599aefa9ffd24009a5620f2205ebe0c75504dfe0287c46f2be2b3c8eed229e"
+  },
+  {
+    "id": "arrow-up-right-from-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=arrow-up-right-from-square",
+    "sha256": "921ae612e56898326a9ef2e160ca7362ebfb0e4372d715b4fc97b539498d63eb"
+  },
+  {
+    "id": "cloud-upload",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=cloud-upload",
+    "sha256": "9289535ba5fef85b4aa10f977f2b19333d9b1ece3bfabf8e4f4d2fe8a72dca38"
+  },
+  {
+    "id": "copy-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=copy-2",
+    "sha256": "71b26ede61693dd8913c2dd75d034bbb024d9f8a42c0e184244f2f7a7b2a21ae"
+  },
+  {
+    "id": "lib-heart-crack",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-heart-crack",
+    "sha256": "2b0a3219a671614f2a82bf4f15cec5abc5879c4541b6999aa0bc8f1a475bc48e"
+  },
+  {
+    "id": "circle-ellipsis",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=circle-ellipsis",
+    "sha256": "ff69c97105d6a4e854c3b94674e494201c0cc3680bfa5f19cf4b38829ce901fc"
+  },
+  {
+    "id": "download",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=download",
+    "sha256": "06c18e975bbafd776786c3c56908547545cb188b8b601d9614c820f2a288e1a3"
+  },
+  {
+    "id": "download-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=download-2",
+    "sha256": "89a26af02c3aece9779aff33b2811f4fdcbbc3665984bba56136f6bfa9103993"
+  },
+  {
+    "id": "lib-align-center",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-align-center",
+    "sha256": "7b4639418fce428df528e277772c36b784b3132b0d48f3f52cb50c9521ccc7cf"
+  },
+  {
+    "id": "lib-align-left",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-align-left",
+    "sha256": "20ca977a321590d72bba36e26f016fe03694ab5301ffadd0aed96a95521b4c0d"
+  },
+  {
+    "id": "lib-align-justify",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-align-justify",
+    "sha256": "5a78a5df29928c63a16ef8278fe64529e0751b172ce4835e1ddc851219263e2c"
+  },
+  {
+    "id": "lib-align-right",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-align-right",
+    "sha256": "20b843f3da8686b959825f929979aed13370b09b0c4351202616e4c921b81756"
+  },
+  {
+    "id": "lib-box-select",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-box-select",
+    "sha256": "02af64d6d70e0a909d1d59b3b113808d099c4a49a191bd2de4955a90cbc88776"
+  },
+  {
+    "id": "filter-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=filter-2",
+    "sha256": "dd25ac6e482fce1f6a116b96071a6aaa216d6ffe08f64f7f1a438d665fece614"
+  },
+  {
+    "id": "lib-bring-to-front",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bring-to-front",
+    "sha256": "ec7ad6f7ae6183c9c6fd825b460d92ab85dce0f16aadcff2701203b6c23d40e6"
+  },
+  {
+    "id": "lib-clipboard",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clipboard",
+    "sha256": "6027b8e1528dbbd9718eea0154724b8eaf08f60aa10c4f5111a4582dd7c25e53"
+  },
+  {
+    "id": "lib-clipboard-copy",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clipboard-copy",
+    "sha256": "1d9d4a32b67b54b3ff51c29c15c98da61573ca3b5f7c41037a7da93898d09c85"
+  },
+  {
+    "id": "lib-combine",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-combine",
+    "sha256": "c70a3a9ebf60efd9f82468c008ec076ab3dfdf7dbf7e28e81bd513029e2de0e3"
+  },
+  {
+    "id": "lib-copy-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-copy-check",
+    "sha256": "6cd644a1e6199e19e710ed378ea664ddffc88148cb129f1ab5f407b79da1ce3c"
+  },
+  {
+    "id": "ellipsis-vertical",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=ellipsis-vertical",
+    "sha256": "595f3258f4f40dde4d919212d07de65d27cf8b9b2024aadf058a92e8b2419646"
+  },
+  {
+    "id": "lib-copy-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-copy-plus",
+    "sha256": "7c0ea58980fb8b6e6c775355b90f1a3877031c770df6a1ed2e01302372b282d7"
+  },
+  {
+    "id": "lib-expand",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-expand",
+    "sha256": "ecad1834d563167bef685c87fc5b5f0e61e4cb817c58cbda4bca5a55564ef732"
+  },
+  {
+    "id": "lib-focus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-focus",
+    "sha256": "23c9c51a30533c27cd8681cdb90d03da232694eb11f5713ec46c01dc129da840"
+  },
+  {
+    "id": "lib-flip-vertical",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-flip-vertical",
+    "sha256": "531d57f034d6552627e964d54a5882585b06ff7c85030e3a847dbf284b4e0ffe"
+  },
+  {
+    "id": "lib-clipboard-paste",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clipboard-paste",
+    "sha256": "4f10531ba4015ac12ba728ac3b6dac3d7ade2a5b3eb03e4fe3158413e8803d91"
+  },
+  {
+    "id": "lib-hand",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hand",
+    "sha256": "c42df3d362ebf155cf1a5f2b3a5ac8df4a51c44d039e76ce0161065c0407c5af"
+  },
+  {
+    "id": "lib-grab",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-grab",
+    "sha256": "ab9a985cad20bc98ec2056e0680bb13a514629441a7a8d895eee405be84b4ad6"
+  },
+  {
+    "id": "lib-highlighter",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-highlighter",
+    "sha256": "cf443f89405032d1198ce4a0b1c1aebdf93492ec484103e8d4c8cbb3e51f1294"
+  },
+  {
+    "id": "lib-heading",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-heading",
+    "sha256": "5d349f8eff5672b20191ff65486a00ea9f8c58a83e1a8176f9b04c78d7ac607c"
+  },
+  {
+    "id": "lib-import",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-import",
+    "sha256": "4a7920f5ef483ade9353106b4dd5d375377039490420180138c425cb799fbf79"
+  },
+  {
+    "id": "lib-copy-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-copy-x",
+    "sha256": "92b3d9430afcc15a52fa25b754cb2fb85e735550b450888530d5393fe784fdd0"
+  },
+  {
+    "id": "lib-italic",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-italic",
+    "sha256": "d36ac18a12d05f890749d96adfdcedabb03e858c619b434e047ff1de9f0d456b"
+  },
+  {
+    "id": "lib-hash",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hash",
+    "sha256": "a2957ce2f2c4d11c829e948a70eacb2a71e8b60597680b54eb80696ec0ebef6d"
+  },
+  {
+    "id": "lib-indent-decrease",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-indent-decrease",
+    "sha256": "98bd28c20c0bccca22498e66ee8b329b162bd207f986788e1fe38a624507c564"
+  },
+  {
+    "id": "lib-lasso",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-lasso",
+    "sha256": "7bc30b4a670ffd5ab70c4b52866388f0738fe28e657da397e5cd10c65581e221"
+  },
+  {
+    "id": "lib-indent-increase",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-indent-increase",
+    "sha256": "b4bbe1a07ec7ccd80ee1c307c6bc179287704d19f8d7aabdd240973a7c99995e"
+  },
+  {
+    "id": "lib-maximize-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-maximize-2",
+    "sha256": "a868733f722385ce2fadf574bb57c8bbcfcec7a3e251f4e64298e2bd8cd13553"
+  },
+  {
+    "id": "lib-merge",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-merge",
+    "sha256": "5451da25f222afacf6d0da0e5d624ff7b52a7144c4eb01b464962a84eb143612"
+  },
+  {
+    "id": "lib-paint-bucket",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-paint-bucket",
+    "sha256": "a67163f0775c31417792093d5d0618e1cea331b21a3160a5d600dfb38d5eaaeb"
+  },
+  {
+    "id": "lib-minimize-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-minimize-2",
+    "sha256": "9d01b032d2d270a6dbfc46c0eb8f883fd1d4acc4e0a1528b19c77b45c4432e4d"
+  },
+  {
+    "id": "lib-mouse-pointer-click",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mouse-pointer-click",
+    "sha256": "2bdcb926ecee3f9d9a60dafda6998f107fc3e7083adb8230a6f30c8a09c8b458"
+  },
+  {
+    "id": "lib-paint-roller",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-paint-roller",
+    "sha256": "e53df4eb321f5ca46c7eb3d002a6a31eb880b13707cdfb774f3b05e264da6be3"
+  },
+  {
+    "id": "lib-pen-line",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pen-line",
+    "sha256": "b5e7931446cdca057ff3f2e9da04a51a611b1183dc66c2900fc17cf3c788ce1e"
+  },
+  {
+    "id": "lib-pin",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pin",
+    "sha256": "d1a490486ce171497f974530494248f7a760b7a86c29d1e99c34afd09e2ccf48"
+  },
+  {
+    "id": "lib-pen-tool",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pen-tool",
+    "sha256": "ebb65b6a03dd33cba6db5f14cca28cf53231c37437e23065b4e55fe5a7e9d4ed"
+  },
+  {
+    "id": "lib-move",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-move",
+    "sha256": "debd0797676787d5ba07dfa019796bdd24cf30f1dfa4ffcb818abb41b70ffed1"
+  },
+  {
+    "id": "lib-pencil-ruler",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pencil-ruler",
+    "sha256": "cd69995ff704d1d57417c70b23fd0bd973ba0d0e1b98b117b388c2e7646196ec"
+  },
+  {
+    "id": "lib-redo-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-redo-2",
+    "sha256": "6ddc3045a88d684739786539b525e2f10d9b1a439b829abcc242412280f517aa"
+  },
+  {
+    "id": "lib-pipette",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pipette",
+    "sha256": "5b282376e10e1205239a1598f50e92f97df7c5bdaa38f5c7e3053438cfd8c390"
+  },
+  {
+    "id": "lib-pen",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pen",
+    "sha256": "8a4fc9622741a37d2ac0e7f7f8cfe3c577318ff70145b32507808a7024f945de"
+  },
+  {
+    "id": "lib-remove-formatting",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-remove-formatting",
+    "sha256": "b1dc085cb32237bfe5c08499eafe2ce8ce8dadd72131b4b042271cad7c33f151"
+  },
+  {
+    "id": "lib-replace",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-replace",
+    "sha256": "a30de01ee0b0ab9e9052b2a7d835cb8e9f756ccfecbb9e8e1b6cfb24ad0339c1"
+  },
+  {
+    "id": "lib-replace-all",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-replace-all",
+    "sha256": "d42d07b4d91fe75cbc70825e98f24460e3af367adb828bea681fd7af25c42787"
+  },
+  {
+    "id": "lib-rotate-cw",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-rotate-cw",
+    "sha256": "dbfa0c4b31a0d29646bed55f1981c5e8a857d7ffd8173efd3005f5a93b8c84b7"
+  },
+  {
+    "id": "lib-ruler",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ruler",
+    "sha256": "c0466a4f4dfe8f7b4b3cd2ba72812e87e0f6a60e085bb0f35c934988d417560d"
+  },
+  {
+    "id": "lib-scaling",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scaling",
+    "sha256": "d506cd3d6e02800a2d304ae2ce8f81eb8bf0be83c1a55a7f1093210e269e2fc3"
+  },
+  {
+    "id": "lib-shrink",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shrink",
+    "sha256": "414037606eb86346b2fa6d545600e4beb93232594a75624a065b27e5ea470c09"
+  },
+  {
+    "id": "lib-shuffle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shuffle",
+    "sha256": "8d1a3b037d60bd9f7f01cc233912ff70d2410bac91165cec4188cd861bc31175"
+  },
+  {
+    "id": "lib-stamp",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-stamp",
+    "sha256": "bb4d7721f713422db8e31cea7ead6c5953db7d40f3e5ea306e75de503b86ec05"
+  },
+  {
+    "id": "lib-signature",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-signature",
+    "sha256": "86586b21ba0164fb4b30d3cad976e477b0c404f504bcd818004d7dbfedf77c3f"
+  },
+  {
+    "id": "lib-subscript",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-subscript",
+    "sha256": "a75595563d88b6d56f709b90c68b69bb6f058c4424327aeb4997df670ae71913"
+  },
+  {
+    "id": "lib-superscript",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-superscript",
+    "sha256": "b6bddc5747b3c3521a240b316311ef9964d71c4619b04f42354ca54f384fa69f"
+  },
+  {
+    "id": "lib-type",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-type",
+    "sha256": "65f8c64765e88caa21d9913b432a49ef6856b3d338e59142ea39c0a54d47d528"
+  },
+  {
+    "id": "lib-strikethrough",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-strikethrough",
+    "sha256": "37ccd15a67b1578ee38f93193ba9f36bd63d56372251e36c1f5706de94c7a0a4"
+  },
+  {
+    "id": "lib-swatch-book",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-swatch-book",
+    "sha256": "883fa46eb9feae18f3e3f546f00d540a2a40fff84d94f49994ea38427f29e45b"
+  },
+  {
+    "id": "link",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=link",
+    "sha256": "ad8e760b00cf86125821fed6466bab991048d5a34c62a4c41cf08801837bed8c"
+  },
+  {
+    "id": "lib-send-to-back",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-send-to-back",
+    "sha256": "d39046695e5fd5cd5a06ff7a50a16f5de3c8538f85106246220b5969aff6bd6a"
+  },
+  {
+    "id": "lib-underline",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-underline",
+    "sha256": "ddb1454bb9af7cfaca940bf094b5e8fd2c8249bdd7ac41dcb8dbed111a3c58fe"
+  },
+  {
+    "id": "lock-open",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lock-open",
+    "sha256": "ed6df1a4ce9bcaf5a03b4854a3bf163031aceea67aebef72cab7ec2e54279df7"
+  },
+  {
+    "id": "lock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lock",
+    "sha256": "cca30fd6083a8f45acacf9b4788385fdd163f8f609e102993502bbcfffa0454c"
+  },
+  {
+    "id": "log-out",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=log-out",
+    "sha256": "ee5b2113194566ab84e1b958d73a86da8f867b8d7fbaa3430432785628e1cbef"
+  },
+  {
+    "id": "palette",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=palette",
+    "sha256": "4f7da6c34a25548f63605709ec7a585baf352a2e352e45d642c1dc540a9d3aa1"
+  },
+  {
+    "id": "plug-zap",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=plug-zap",
+    "sha256": "67bec86eadd7e49b02db71d2c43a75743cd8949fe604ae3ceb16b19f8f4ced47"
+  },
+  {
+    "id": "minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=minus",
+    "sha256": "a5b32bd64bd43149cd5984befa32134b6e2ab24b67e4b1fea1d174d5eea86c98"
+  },
+  {
+    "id": "plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=plus",
+    "sha256": "b54dd771fe5d663b86e0efa970601fc255b764641868f9bed520ff086fb1caca"
+  },
+  {
+    "id": "lib-text-cursor",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-text-cursor",
+    "sha256": "a6cc6d4e5034e37e271fbc6a7fa4ece2f34eedf4c87a63463d6109c7b5e889e8"
+  },
+  {
+    "id": "plus-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=plus-2",
+    "sha256": "c7d2c9bfb1ab966b9d267bffcc6c23a0c1f6d096158df521258239f0b2595242"
+  },
+  {
+    "id": "rotate-ccw",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=rotate-ccw",
+    "sha256": "d09377ece400beda83eeb4442b37d86f91198664778bdca992b0ef396aeabce4"
+  },
+  {
+    "id": "refresh",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=refresh",
+    "sha256": "661c419d6bf13ae9f0cc0e8d0f125041e3b70e2e5449b31d48f1d9c0c119f24d"
+  },
+  {
+    "id": "save",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=save",
+    "sha256": "671b4280cd631f1f8c1db9e181011b0a3cb6ad0b96a3f1add39b12ee00260548"
+  },
+  {
+    "id": "search-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=search-2",
+    "sha256": "4a60bcbe70871d87d69441b6212a40c09f0292cfdfb16b4ae54d0ed8b0ac5484"
+  },
+  {
+    "id": "settings-3",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=settings-3",
+    "sha256": "461bd77406569b47321b5c95c22a22c66a6211792cbc35ae0e50615f8277819c"
+  },
+  {
+    "id": "undo-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=undo-2",
+    "sha256": "ee8a8a3335147995295c00d46dbc1a95c528b56cb7aaa80a61a4fb9edd4a44e0"
+  },
+  {
+    "id": "upload",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=upload",
+    "sha256": "8bae98640001e262a1077c49cd6f043e84008d01761f3534854a5e6479891188"
+  },
+  {
+    "id": "x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=x",
+    "sha256": "4291cdf3364e3e28c3c07871555dc2f29f22d3daec97fc8537ed910ef0aa4419"
+  },
+  {
+    "id": "xmark",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=xmark",
+    "sha256": "8058378efc28582cfcb62df4312f25eeee43cc0a3ae1745dbac6d83b420084d4"
+  },
+  {
+    "id": "pencil",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=pencil",
+    "sha256": "35872b63cb79acd04cdc0eb8d5113798783fa97bc10690127c2ec8c20e954964"
+  },
+  {
+    "id": "arrow-left",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=arrow-left",
+    "sha256": "66df1da1966da9bf91a925d818058c1fd2370422e81aa82fc344717cad307f57"
+  },
+  {
+    "id": "arrow-right",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=arrow-right",
+    "sha256": "a384c30fcb87a7411265bd74bf143c6a23ca8140ef9a9d137841a04d2117ef45"
+  },
+  {
+    "id": "chevron-left",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=chevron-left",
+    "sha256": "138230b088aa8f6fccbd1f1e13bae7d7231afee7561f1341b1922b56ac8a2280"
+  },
+  {
+    "id": "briefcase",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=briefcase",
+    "sha256": "edee4b8d2d2b42e702507e250d9276e019f9c3d2251206671deb4823ddbc2546"
+  },
+  {
+    "id": "arrow-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=arrow-up",
+    "sha256": "0555afd943fee83f5f4155c5d266d3f555ae7090aa04b5df7777e35f0b3c37b3"
+  },
+  {
+    "id": "arrow-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=arrow-down",
+    "sha256": "7ae27668d23deb0bc4cef0de2540382f918f706fb42d855d50422eae0d72948c"
+  },
+  {
+    "id": "chevron-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=chevron-down",
+    "sha256": "d5e944cd9c9652364ec68bf4c9032df72bcacd7c91c9d42fc1d66c40c802322b"
+  },
+  {
+    "id": "ellipsis",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=ellipsis",
+    "sha256": "9ece6273dcf268d349775826be0277a5c47d77fffeb17108805ed2e70751a1a0"
+  },
+  {
+    "id": "layout-dashboard",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=layout-dashboard",
+    "sha256": "4f27286696af5ef2642c5aa6d80fb32cc8735184b39e064ba220d7736f9d4e8f"
+  },
+  {
+    "id": "lib-arrow-big-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-arrow-big-down",
+    "sha256": "6abd83e063dd4581c34d4aef360c731618878391b56344414b573d38c14ccab2"
+  },
+  {
+    "id": "lib-arrow-big-left",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-arrow-big-left",
+    "sha256": "cb3b791f2c3ba28fc91283226463e966742836133cc2b49247e3626bdce02f5d"
+  },
+  {
+    "id": "chevron-right",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=chevron-right",
+    "sha256": "1ca2e069734b2e51f6d2898445a475fcc2a6d41361eb73719a883d27929b2df5"
+  },
+  {
+    "id": "lib-arrow-big-right",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-arrow-big-right",
+    "sha256": "c42bfb42ddef4008febf95144469dee9f6077b95a994c096f7e16c41d1b2732e"
+  },
+  {
+    "id": "lib-arrow-big-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-arrow-big-up",
+    "sha256": "ad3c46d4a44d53bfaf767516cd1012bc32b572cfe743cce64493281b1c834244"
+  },
+  {
+    "id": "lib-arrow-up-right",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-arrow-up-right",
+    "sha256": "a9a1c0ed2413279531635d8b78b3c63ad47492589971429129ac594c6abe0261"
+  },
+  {
+    "id": "lib-chevrons-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chevrons-down",
+    "sha256": "d65f82ec1d04b394f945ebfc654aea8929112ea49c280a3f6864c298f6eb7c7e"
+  },
+  {
+    "id": "lib-chevrons-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chevrons-up",
+    "sha256": "56c6e60e315ddb33c03296296d39326be919c84c4ca03947a87d4a8aefb8e203"
+  },
+  {
+    "id": "lib-chevrons-right",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chevrons-right",
+    "sha256": "77dd6245549a33e2133ecd5bc84a7093d21f7beb70ab3d5ee85331d2c5fd92c4"
+  },
+  {
+    "id": "chevron-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=chevron-up",
+    "sha256": "6e396d25b1075e02afc112ccf16985054f3f135dc29166ab6ba5e003b2cf2c2d"
+  },
+  {
+    "id": "lib-chevrons-left",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chevrons-left",
+    "sha256": "4ddcd44ea06572871fde7a1284640855faed81859ab851eb37daebb6cd0fa7bf"
+  },
+  {
+    "id": "lib-columns-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-columns-2",
+    "sha256": "7e606caff3d41cf31ac5a113e1f3169682dabcc635731a5e5b19fbdb6bdb3873"
+  },
+  {
+    "id": "lib-columns-3",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-columns-3",
+    "sha256": "4dda255d4d45e4d0ff2a37355448c75bae707dc27f4e46edefd6623159b5081f"
+  },
+  {
+    "id": "lib-compass",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-compass",
+    "sha256": "16a6e8b73595b2820f63ab73b220cfed106ae8ef9271537daeb9423f6b6ec302"
+  },
+  {
+    "id": "lib-layers",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-layers",
+    "sha256": "1e6e9fd0ccb74a1e0824ff5a7c3eb4f3bdf191eff071ce640293a9e06e9deb8a"
+  },
+  {
+    "id": "lib-columns-4",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-columns-4",
+    "sha256": "61b7a37b2124846d00a46571e12d388f94674a9e5252255b2d6c37a6521cbc1f"
+  },
+  {
+    "id": "lib-grid-2x2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-grid-2x2",
+    "sha256": "800f836cfd7afc15cf6185318f4ffe263a51c613eb6729eda986295bde3a9dd4"
+  },
+  {
+    "id": "lib-layout-dashboard",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-layout-dashboard",
+    "sha256": "eda66ec6458525b43570f9b2a10ad62d94ea3462fc5d795594a36e35c10899ab"
+  },
+  {
+    "id": "lib-layout-list",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-layout-list",
+    "sha256": "0df04ced321cfb40fef6b8d588cb81f601c8abbc817b24324da817c9090d0aaa"
+  },
+  {
+    "id": "lib-layout-grid",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-layout-grid",
+    "sha256": "76d06a9e443c5540db83a895d21d77c9d4b8bf7df237b73b140ae87d491ef21b"
+  },
+  {
+    "id": "lib-menu-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-menu-square",
+    "sha256": "3a59d3f01070a4bbd30124a46da68e4f65f505037c763e39a4f9849eef2f2f7f"
+  },
+  {
+    "id": "lib-layout-template",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-layout-template",
+    "sha256": "3a46a0825a4ecaa09c6064f5fd2ea2d43dc43f9778908ea0d3be2e9df1e07db6"
+  },
+  {
+    "id": "lib-panel-bottom",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-panel-bottom",
+    "sha256": "a47aa148e144c0b90006e4aab629da235b6f73e10b9e4c077689d706bc0045da"
+  },
+  {
+    "id": "lib-list",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-list",
+    "sha256": "227e079197e97a8ac53158dab5c2832c7152104c9fac6f9eee31d8a3c5b86c5e"
+  },
+  {
+    "id": "lib-log-in",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-log-in",
+    "sha256": "fa358fd68917419c9cce67467f021adbadd4e4c57f574628b00835e2ac077a1e"
+  },
+  {
+    "id": "lib-panel-top",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-panel-top",
+    "sha256": "75a9378626d1eb82c13ea1bf8203140e344ef90eeb7a805dccf7983842328cb1"
+  },
+  {
+    "id": "lib-panel-right",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-panel-right",
+    "sha256": "429b7839f183634c660680a79189bfa6949b404658450144f5cfa388ea997316"
+  },
+  {
+    "id": "lib-panel-left",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-panel-left",
+    "sha256": "7f0ab184e88c261fc3c2a1a272ac6d6ad646769299a50c6103e467b7411385bc"
+  },
+  {
+    "id": "maximize",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=maximize",
+    "sha256": "62b1bd912ad4d875869070bc8f83aac776dfe9bc681e162b8d3235572f774a64"
+  },
+  {
+    "id": "panel-left-open",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=panel-left-open",
+    "sha256": "5257ec2d87d660ccc9de12dc4b8d0e78e368f4de62d996ec8c604d5ca1836a5c"
+  },
+  {
+    "id": "settings-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=settings-2",
+    "sha256": "393ca631d57f3a367e91ec978fe8d62fd2eeb0f925bb48fa2e1ea11098b72171"
+  },
+  {
+    "id": "menu",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=menu",
+    "sha256": "790182ecb9fed8f947e33f7b4bac2454f54f28cda0c2fe6acbf9652644443332"
+  },
+  {
+    "id": "heart",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=heart",
+    "sha256": "24a1ab9bf17584c896b2f87501a882b9b5b9503e663ad66598e0e2b9f3a44889"
+  },
+  {
+    "id": "building-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=building-2",
+    "sha256": "176b7b2fd2e69eadbe238f53dc1a181ff1b019f1a6a627566f3bb0432d7bcc00"
+  },
+  {
+    "id": "lib-at-sign",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-at-sign",
+    "sha256": "125fb60d9ec0232b95a0d4fabfbaf217e045ed6083a272bc02fb7c992420490c"
+  },
+  {
+    "id": "lib-badge",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge",
+    "sha256": "eb0b168edb0c82233932ee9e15f375ba9eaf0e391466efdc539df9e11506e506"
+  },
+  {
+    "id": "lib-badge-alert",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-alert",
+    "sha256": "c853fff4072196c7b35430d4999b3b369b268dabf18d9578c7e2ad858e29dfaf"
+  },
+  {
+    "id": "panel-left-close",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=panel-left-close",
+    "sha256": "0e3758fcac6717625f96b1ae325225d3dbcca1d6a280768d35e8ef52e389583f"
+  },
+  {
+    "id": "lib-badge-info",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-info",
+    "sha256": "60dc43758c77bd229d9560012e9d546b3d56ef350acbf51b76b4ba4dd02bcfc9"
+  },
+  {
+    "id": "lib-badge-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-plus",
+    "sha256": "6bd0c76e867247cc8078ab073dba8e8db95b65e9e95c0d404fba9de91d0d213e"
+  },
+  {
+    "id": "lib-badge-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-x",
+    "sha256": "2621694c16b4a421833f25b00fadee9aeeb5067b9128785bc7359220c076572e"
+  },
+  {
+    "id": "lib-briefcase-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-briefcase-plus",
+    "sha256": "458ae3bf6f7a99e1aacb59fedf98d05bf07e4cdb55dc92a1b4b816397c378b85"
+  },
+  {
+    "id": "lib-briefcase-business",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-briefcase-business",
+    "sha256": "7712ade2f343df5079f1082453778ac3b0d7e7ecd25f7af0fdedee65cf53c97b"
+  },
+  {
+    "id": "lib-briefcase-medical",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-briefcase-medical",
+    "sha256": "7108dcb362a929bb3839d750124f65f396362ab43ef8759f2807c5da61b01d3c"
+  },
+  {
+    "id": "lib-circle-user",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-user",
+    "sha256": "bcffc0f65805a0f8e1387924f4587146922bcb049242283fa469c9f5efe3bcdf"
+  },
+  {
+    "id": "lib-bell-ring",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bell-ring",
+    "sha256": "bc4406ffcc4d9fd457701cd5d077728be2b262197078ba0e16aff24b815a2239"
+  },
+  {
+    "id": "lib-circle-user-round",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-user-round",
+    "sha256": "1b73dcc8805eb9dd4afc4ad5eb6446c24842b91f98ca4ed040ff9424e42842ba"
+  },
+  {
+    "id": "lib-contact",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-contact",
+    "sha256": "a3627d16a86e77a2c5df9d745de1d151d789b5ab325893646c1c0f4db663ba33"
+  },
+  {
+    "id": "lib-crown",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-crown",
+    "sha256": "c88fc250130fab82b39ee56bb5ca726f7ec9f4fca2acea39683e84e8bb8b3e6d"
+  },
+  {
+    "id": "lib-contact-round",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-contact-round",
+    "sha256": "51df0d30a985f0119324406bc92efce08be61728b7c738360290ef729b45ebb9"
+  },
+  {
+    "id": "lib-hand-heart",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hand-heart",
+    "sha256": "7543362df6bf408dcd02ee69e3e9edea0c309906fd4dfbd57df6af7f6a13269a"
+  },
+  {
+    "id": "lib-award",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-award",
+    "sha256": "c53693a1d7d21925be24cc9fccc50ddbacdbd7815034abdf9275dae5e2ee65d8"
+  },
+  {
+    "id": "lib-group",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-group",
+    "sha256": "5d31f939d63ec6a168a2e1337706cb6d1810311ba1e4fa53e8cc97b698ef841a"
+  },
+  {
+    "id": "lib-handshake",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-handshake",
+    "sha256": "942326eb6ec0c7a0460d70264acdbd8b02a7656d7fc17a473b6db67e1f88bf2b"
+  },
+  {
+    "id": "lib-headset",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-headset",
+    "sha256": "5a3fa9e54485075c49ddea2281d2426a267ed516ae73d513734d3ea127d36c28"
+  },
+  {
+    "id": "lib-hand-helping",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hand-helping",
+    "sha256": "8c7a92fd15e68e0a35df951b98251dfba011051b7f48d3558611c5d4b116a3d6"
+  },
+  {
+    "id": "lib-hard-hat",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hard-hat",
+    "sha256": "77d8d49013670017c20d28d79247cb24d285973e32addce33fc37655a9f1a71e"
+  },
+  {
+    "id": "lib-mail-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mail-check",
+    "sha256": "5da2651ee84de6ac10d7f43fa6574e37be46bf9b974e0aae76373fd1976ef375"
+  },
+  {
+    "id": "lib-mail-open",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mail-open",
+    "sha256": "a1c4dcb2821ce9172c510e83ec3af92c29fadf8d71a4aa7ca1f3d55fd20a0982"
+  },
+  {
+    "id": "lib-mail-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mail-minus",
+    "sha256": "005bb323b97212bac59468872c9134a1ab2956405f9a3e74eebd011148deb87e"
+  },
+  {
+    "id": "lib-mail-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mail-plus",
+    "sha256": "a342dc1252b8b5b442fc1b8952dbce58a188db1d06ba3a227cad9d795dd1f299"
+  },
+  {
+    "id": "lib-lock-keyhole",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-lock-keyhole",
+    "sha256": "014c341ad069c9074b561165f3c35dd748dedc2e28be8fd34341fe15db01606d"
+  },
+  {
+    "id": "lib-mail-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mail-search",
+    "sha256": "07f8fe93b29b39b978c61fa314a887bd89aed658521faac2d1e54f6e23d347c8"
+  },
+  {
+    "id": "lib-mail-clock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mail-clock",
+    "sha256": "e9ee16850b05d2611d7e58e4439e2f625cc8bd83a6f046a45748078c1bed2c37"
+  },
+  {
+    "id": "lib-id-card",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-id-card",
+    "sha256": "d528b2d1f360318778190640d2db3434127da4be51352406075cfa19f118adea"
+  },
+  {
+    "id": "lib-mailbox",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mailbox",
+    "sha256": "5ce9f91fa24b7c82a972c031f99c95eb2668b164f7c58858087d7bb14a117378"
+  },
+  {
+    "id": "lib-medal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-medal",
+    "sha256": "31c047e3a7a84729eaacf3eac07d96be8273ecffdd6b138b0414a37b2c26282c"
+  },
+  {
+    "id": "lib-message-circle-more",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-circle-more",
+    "sha256": "fb9c112bd5eb690b94591212446ce01a8247b2b05f5c5f2fcf6e01e7711a557f"
+  },
+  {
+    "id": "lib-mail-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mail-x",
+    "sha256": "53a4b2c85315f27cb9a0bd5654c63d349559185c485e394e1954d1eab1cee86e"
+  },
+  {
+    "id": "lib-message-circle-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-circle-check",
+    "sha256": "08082dbe5910e44176ced7a3b1632b367b5fc46dda4bbd81bbdff70cf8c60424"
+  },
+  {
+    "id": "lib-message-square-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-square-check",
+    "sha256": "09b97910fe96245110e638b5f2b3e6b9f940ba6e90b506505871e995feace6a4"
+  },
+  {
+    "id": "lib-message-circle-heart",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-circle-heart",
+    "sha256": "5753374432bdf7308993d871c131b317d5fde6c7f3654ae274e6fe46e221cf98"
+  },
+  {
+    "id": "lib-message-square-lock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-square-lock",
+    "sha256": "e38453d03d4a3a7d3e35e512f85641de83fe4d6d86b51745adc35d099ee92816"
+  },
+  {
+    "id": "lib-message-circle-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-circle-plus",
+    "sha256": "a74bd8cebb6450a346c20cb03cd9940210448df2834e965c8568320506b5158e"
+  },
+  {
+    "id": "lib-person-standing",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-person-standing",
+    "sha256": "d075fa96b363f16af94443ae9324712aedb95c6a3f2541814028e2e77016c3cc"
+  },
+  {
+    "id": "lib-message-circle-text",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-circle-text",
+    "sha256": "0aeaf669d70e697787d5684a961a4953be54666f579f1142090b569ccca91e61"
+  },
+  {
+    "id": "lib-messages-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-messages-square",
+    "sha256": "ad2435acfc96368b1b096aff08ddbab5b08fd4dc3b1933312992181cd6ad6aab"
+  },
+  {
+    "id": "lib-phone",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-phone",
+    "sha256": "861f85b49e4b099192b24354331928fcf6dd25179bfadb476a304c2f5da5c1dc"
+  },
+  {
+    "id": "lib-message-square-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-square-plus",
+    "sha256": "f3474495a4fec66e3b7dd9cea4ae3ba54174785332dc3fb0887d53a7b3671a46"
+  },
+  {
+    "id": "lib-message-square-quote",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-square-quote",
+    "sha256": "7a914fba96059a2ff9cc5e58044f7181821f6a70d310b6d79a884055d2d1cc1e"
+  },
+  {
+    "id": "lib-network",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-network",
+    "sha256": "49080284547517ef3df5651223fd81ac01a3f898564a76d21cc75f975536470e"
+  },
+  {
+    "id": "mail",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=mail",
+    "sha256": "90b531cf2b024182d8cf250141e0f193bbd8bb63c9c68f243eccbacee3fc20b8"
+  },
+  {
+    "id": "lib-phone-missed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-phone-missed",
+    "sha256": "4d8ebf59cde868209e53ac51995570755e9d8e90c612af96f9ef3e1b953af95e"
+  },
+  {
+    "id": "message-circle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=message-circle",
+    "sha256": "f165e600e20b8b47b33482a135778743b48815ec738279859ded696caebf3b96"
+  },
+  {
+    "id": "lib-video",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-video",
+    "sha256": "390f79238a89ab1fc6f18a70365c8d4f39934f1a6eeabc4394b87847c7ce10a8"
+  },
+  {
+    "id": "lib-smile",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-smile",
+    "sha256": "85265c6d9f65600734264ed02a728021e4eb5827e87b0c6adeb2162fc2ee3414"
+  },
+  {
+    "id": "lib-phone-incoming",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-phone-incoming",
+    "sha256": "338d52ff421e77666cb181afd910ccf03a328d05c119e8cd5aecb583ca81df7b"
+  },
+  {
+    "id": "message-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=message-square",
+    "sha256": "a353aac668cbee562301408f6f08549506b516d3ba7497ef60cb034ab9d462b7"
+  },
+  {
+    "id": "lib-user-cog",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-user-cog",
+    "sha256": "00d4a53a550e6d3510317131e95f815070f722947a2e4d54374bf81c7fc80641"
+  },
+  {
+    "id": "thumbs-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=thumbs-up",
+    "sha256": "403855ed24f9a97b1421872a04c4de3241e60aa350e98893ccbf0e81044e57aa"
+  },
+  {
+    "id": "unlock-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=unlock-2",
+    "sha256": "32a8f75b9d04fc4471a03082fd58f0402227298ab42584b3e514c85f4f982469"
+  },
+  {
+    "id": "share-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=share-2",
+    "sha256": "89190c56d2ba2e97fc38d166056ebf692a636783c9475a7df524a93576d2509c"
+  },
+  {
+    "id": "user-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=user-check",
+    "sha256": "af9624a78ee09cb61c65aed6abd407d04a0081b709ac340b01fcfb7b5bd5ffc1"
+  },
+  {
+    "id": "shield-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=shield-check",
+    "sha256": "a7e6b2a294242b77af7f183d5a89713bbd53bd9e9449998f8ff89ade0d1766c0"
+  },
+  {
+    "id": "user-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=user-plus",
+    "sha256": "92a157563629d71d820261ed62b8cc7ff78a472067d881d539c6e030d1fa7b57"
+  },
+  {
+    "id": "user-round-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=user-round-plus",
+    "sha256": "19d4528afdfa603a65e40572d409dd7a0934eddcae9d794f1d093109a5e887b8"
+  },
+  {
+    "id": "lib-audio-lines",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-audio-lines",
+    "sha256": "273a59bed3193b9d713b0c64784fa65eff4f400a3cc8ac1597f2d79a6d815def"
+  },
+  {
+    "id": "users-round",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=users-round",
+    "sha256": "117772dc1bfaa9f44c293bf565a5de4e455f4caab0a8a3f3aefdbd4a0b79b594"
+  },
+  {
+    "id": "users",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=users",
+    "sha256": "949c54894094b5caedae4ebcf46d08261d801f31eff9410fe9920e7f3a528ef8"
+  },
+  {
+    "id": "lib-atom",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-atom",
+    "sha256": "9e5bb9cc1a78128987886831bfa24902d5acd2359ecd43aec8326efd2a2b9de0"
+  },
+  {
+    "id": "lib-antenna",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-antenna",
+    "sha256": "6e9f2c79ec9e624309b88fddc947945f310d2d36f49535fdebe28c4237758f17"
+  },
+  {
+    "id": "lib-audio-waveform",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-audio-waveform",
+    "sha256": "021f880ba5e3a55486d9e2dad1ba4c0c363e04d85702bcf1d4cb26931bee2103"
+  },
+  {
+    "id": "lib-bot",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bot",
+    "sha256": "b7b312d32012616e4b1050b7f5e739408404c08b47e6e0fcfe3e439fc36ae176"
+  },
+  {
+    "id": "lib-binary",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-binary",
+    "sha256": "affbe46792aa5c55198b4f3cc8d7c34c6ebd520732ca13e59df3465873d0843e"
+  },
+  {
+    "id": "lib-bot-message-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bot-message-square",
+    "sha256": "1c27eaa76709287216565c4d04112f034f4f458e804d7cbeef37a29636a5a6bb"
+  },
+  {
+    "id": "user-round",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=user-round",
+    "sha256": "ff9b03431d981655e76db71a454948d3b77e39c07320599f7d98614ca649fb74"
+  },
+  {
+    "id": "lib-brain",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-brain",
+    "sha256": "e4bc6975065d7c296ebc7207e9408ce3ed67b4cef16b145414e2fac0e49a20dc"
+  },
+  {
+    "id": "user-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=user-x",
+    "sha256": "c66e846de3dd1426fbe2c6a8616ace30b24b72339b9d6cc0f5703592867d2ff9"
+  },
+  {
+    "id": "lib-beaker",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-beaker",
+    "sha256": "e6dd550721bb113c5324a5cdb398f8d4b0f7e9d458b8c5588872b2752937b9ec"
+  },
+  {
+    "id": "lib-brain-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-brain-off",
+    "sha256": "6e8191f6833038a4ca76aa108fd3d6b0f45df27f48fbf593760e308518a24c86"
+  },
+  {
+    "id": "lib-bot-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bot-off",
+    "sha256": "2083da5f2e27d3af0524c8ef03a213e5378cf3a451d4041309b6a244f2643676"
+  },
+  {
+    "id": "lib-bolt",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bolt",
+    "sha256": "e75872457d5635c14941649f7c349e913803717ede4184d635d98a0316bb4361"
+  },
+  {
+    "id": "lib-brain-circuit",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-brain-circuit",
+    "sha256": "ed0c397c53bbe47a0fee6e1a8f844661ddbd8acbbe0279448aa30894e2d106c0"
+  },
+  {
+    "id": "lib-circuit-board",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circuit-board",
+    "sha256": "91d8170644ab56941739ecca6d73ef967be5d3a14ebf1cfb39db9ad35f6c8491"
+  },
+  {
+    "id": "lib-cog",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cog",
+    "sha256": "b64750fa62b4c043dfe2bafc94602e3696e774c96dc8ac77d29328bdd7d0eb05"
+  },
+  {
+    "id": "lib-database-zap",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-zap",
+    "sha256": "49f2d2416ce4fe403cbebc448d8802148b2a4fd228d39c944574b420ade0cc95"
+  },
+  {
+    "id": "lib-command",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-command",
+    "sha256": "777ae7e36d6700c0590d3b42cce314d883316a5ae2f2686d78470f86cbeb9b74"
+  },
+  {
+    "id": "lib-cpu-ai",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cpu-ai",
+    "sha256": "ccbd4807a7de33e0aa9affcb82145393be879d75341b8e2e82b2c4fbaf803c5c"
+  },
+  {
+    "id": "lib-dna",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-dna",
+    "sha256": "cd62dec37109abf99dd94f21c8602735f3d9c79a2d8be3dd4466ec196daf58c6"
+  },
+  {
+    "id": "lib-flask-conical",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-flask-conical",
+    "sha256": "1e444297935fa4a47573a37e8a7b4f47a3b4d9ca4025d76c3edeb5ccca9e8271"
+  },
+  {
+    "id": "lib-flask-round",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-flask-round",
+    "sha256": "6faa0d3c54b6eba19f7b651a3312e953a6f87edcf986b3430d003d639b4ce620"
+  },
+  {
+    "id": "lib-function-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-function-square",
+    "sha256": "857594ea6a2998b4b71ecd74348690e580e3cef7eb6cbce34b2ce2dae4803c37"
+  },
+  {
+    "id": "lib-iteration-cw",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-iteration-cw",
+    "sha256": "f2c32ce9544ea4bef5d273263b910a4e1da7b6125435089666a1593572e9fd00"
+  },
+  {
+    "id": "lib-message-circle-code",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-message-circle-code",
+    "sha256": "08dc18507d26dd0d7e0f76e7912a274a0fb0c9c369a83d9d1dbd9540fe66e82c"
+  },
+  {
+    "id": "lib-gpu",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gpu",
+    "sha256": "cc9301a7f7af4c3abb3c9db42e147ebf8719825fac0cf711dabcc2708d49392b"
+  },
+  {
+    "id": "lib-git-branch",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-branch",
+    "sha256": "d7365e32265aa9ed3fd375ff4e84cc39ff248efceda60c82be05e22d52071e2f"
+  },
+  {
+    "id": "lib-microchip",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-microchip",
+    "sha256": "ffbd2c873039c7a13079e6680aba4c0b06585c48910bb3eccea4fd68fffd1657"
+  },
+  {
+    "id": "lib-iteration-ccw",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-iteration-ccw",
+    "sha256": "b245dfc59fb6753ec2c32533c17827f6af7e0a730396907beaa248eb271bd189"
+  },
+  {
+    "id": "lib-infinity",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-infinity",
+    "sha256": "c84c62245a30da4ea4f69a4edc8f4fcae4cdc105bdfa41ecc2eb9d2dde73f0be"
+  },
+  {
+    "id": "lib-radar",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-radar",
+    "sha256": "6a7031417aae1d0f86bd53d1926e7b751c14305dc6ef08067132317abd9456c8"
+  },
+  {
+    "id": "lib-satellite",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-satellite",
+    "sha256": "b0bb2df64e633ccb8398e66c0157c88bde23fb829df99312a290ba02e0060470"
+  },
+  {
+    "id": "lib-orbit",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-orbit",
+    "sha256": "e819d015877e5a21d7ad84dc92cb2fdd507c379eef340f2375ba8bd04d99a270"
+  },
+  {
+    "id": "lib-scan-box",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scan-box",
+    "sha256": "017c0ca596d754423f9e4fe388f23f122eceba8f0864ace346adc8318013e2c1"
+  },
+  {
+    "id": "lib-scan-qr-code",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scan-qr-code",
+    "sha256": "3f764c63f8e08c8f02aaacf9f7bac0680d664d12119af1adaab8e0200294a033"
+  },
+  {
+    "id": "lib-scan-line",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scan-line",
+    "sha256": "30cc568ca9936b5f0af5ab6af7b30ab019895d0aeaee33bc9931e91320133309"
+  },
+  {
+    "id": "lib-scan-eye",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scan-eye",
+    "sha256": "c42ee8a21e0af6185ef815a71c905b1e9ef79a1f2545b3db42530cd395060e1a"
+  },
+  {
+    "id": "lib-scan-text",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scan-text",
+    "sha256": "807bf5d85944ec30e636d4038277dc4a52a1b17aa66443eb914c1dd378f9267f"
+  },
+  {
+    "id": "lib-workflow",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-workflow",
+    "sha256": "4f71a9d3b0f216895405b2cd74552862031f46611b3645541b97026482c382aa"
+  },
+  {
+    "id": "calendar",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=calendar",
+    "sha256": "be8ef37bb546cb52c16c1864052757988fd50faa3b613772a52e333e1d90b9da"
+  },
+  {
+    "id": "coin",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=coin",
+    "sha256": "9a33c2ed0baed52af5eaa34512d357611157bf2750f28881d41054559d599141"
+  },
+  {
+    "id": "chart-bar",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=chart-bar",
+    "sha256": "aad4a9e20376feaab05a1645c03206e91cd4ddb3137ce2c4fe29c382d3f20cf0"
+  },
+  {
+    "id": "database",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=database",
+    "sha256": "beccc63bc885590e844fb0e0252bf74833e3be210b6663dc1cfe8157fd1afce3"
+  },
+  {
+    "id": "lib-scan-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scan-search",
+    "sha256": "ec7a2533af60a49c581317dd2f8ed99c366ac71ef3aa8169d3e7bd65de3582d8"
+  },
+  {
+    "id": "database-backup",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=database-backup",
+    "sha256": "3d68fffc2659ed34ecde41e7e1f0692f9c37fb0509ac5695a4b5d9ed42fda88c"
+  },
+  {
+    "id": "lib-activity-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-activity-square",
+    "sha256": "df3297dc0514c9dc40b8a91f83dc088841f63dad24c90d0f201131adc9f14b70"
+  },
+  {
+    "id": "lib-activity",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-activity",
+    "sha256": "4f07d6845c8855e1f2392ba35d680cf8d0eae061e3531f57102eefda747730e0"
+  },
+  {
+    "id": "sparkles",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=sparkles",
+    "sha256": "bd7eeeee65d522725d54f83ac74c66cb8909ebadc9f3befbcd00d71690514f8b"
+  },
+  {
+    "id": "lib-chart-area",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-area",
+    "sha256": "f0802d4efa0b10bf80b0b46151a225a26ccbda33e2cd983fdb89457e7478db00"
+  },
+  {
+    "id": "lib-angle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-angle",
+    "sha256": "6ed1c5e657c3185908463b1dcf24e5d1a50fde8330d1ead8b4362db8346bf5ce"
+  },
+  {
+    "id": "lib-chart-bar-decreasing",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-bar-decreasing",
+    "sha256": "c18f9e1cd31ee8e212721e64854f3d9caefe84661b4c39e682c475c91cb625c6"
+  },
+  {
+    "id": "lib-chart-bell-curve",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-bell-curve",
+    "sha256": "25e0946e49836edcc85edbcaac4bc4024b1b7ad15d599b06a3dc0ff740e1d46e"
+  },
+  {
+    "id": "lib-chart-bar-stacked",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-bar-stacked",
+    "sha256": "4c3dce416894019273d5ebc7dc125a55300514a07f760a85673959cd07b19a86"
+  },
+  {
+    "id": "lib-chart-bar",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-bar",
+    "sha256": "bbf4270c3f1af788198b0243028f030c872896c4a5dae71be62ca1cf90bb7851"
+  },
+  {
+    "id": "lib-chart-column",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-column",
+    "sha256": "4e989580f599409eb1556fb948daaac5e97e994a724fe2f3ce40b4ed5da02c10"
+  },
+  {
+    "id": "lib-chart-column-big",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-column-big",
+    "sha256": "aab5b6148ec5462c17c68a17416fd3998812a4bb9cf26d804eaf396729e820e3"
+  },
+  {
+    "id": "lib-chart-column-stacked",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-column-stacked",
+    "sha256": "c34d2333d9a9e81773789d76c5edd2e19e29058b006db510a3601014ef8aaff4"
+  },
+  {
+    "id": "lib-chart-column-increasing",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-column-increasing",
+    "sha256": "4016b31a62efe322e24604872afd89f89d823f74a6aa85a6123e35fa6b476dee"
+  },
+  {
+    "id": "lib-chart-column-decreasing",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-column-decreasing",
+    "sha256": "35a8370036f27add5960f803e818e956920f8e9ccb7ba65e5c278fd2c0abd416"
+  },
+  {
+    "id": "lib-chart-bar-increasing",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-bar-increasing",
+    "sha256": "6bd04a9eef9c9f1ea1f8e2698b7f3ffab7e6bb458536118998ce6097799c7935"
+  },
+  {
+    "id": "lib-chart-no-axes-column",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-no-axes-column",
+    "sha256": "8339cf9a63a03b4c7fe934c83e2edb96a41025589d783a543be0e2db972f3a34"
+  },
+  {
+    "id": "lib-chart-network",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-network",
+    "sha256": "17aadefa1cf9a7d970e8effc70bcb9d012623b7430926aff4ee1c9040f8f3e33"
+  },
+  {
+    "id": "lib-chart-gantt",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-gantt",
+    "sha256": "48b25b7f7d86ecb2d4f0838b01ff3b334e296a583577d2f45a1603d94d5cedee"
+  },
+  {
+    "id": "lib-chart-no-axes-column-increasing",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-no-axes-column-increasing",
+    "sha256": "15e08361f535ef211bcecf1fe3c3367163db1eeced6d9ee721f8672e745be852"
+  },
+  {
+    "id": "lib-chart-candlestick",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-candlestick",
+    "sha256": "b982481e4b3099bdd59c4a766a9980338ed76fca79526240209e1f96d8ee3a59"
+  },
+  {
+    "id": "lib-chart-quadrant",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-quadrant",
+    "sha256": "d34ae03356852a80959e694d78845aa2133fceaf07f3075e89f358ae8d5600b0"
+  },
+  {
+    "id": "lib-chart-no-axes-column-decreasing",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-no-axes-column-decreasing",
+    "sha256": "3637b7c898a0452fcef057142d573ef10de4968a360e16dff6ca78a5f714e806"
+  },
+  {
+    "id": "lib-database",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database",
+    "sha256": "13b11a4fb0d8381514ee48e568496a7ed71b935a0809eb4e9840b291fcf97c2e"
+  },
+  {
+    "id": "lib-chart-scatter",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-scatter",
+    "sha256": "90d2850729d2a1410fcd625281a6b684c4ca55c5e67752e4b294592551d9be4b"
+  },
+  {
+    "id": "lib-chart-spline",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-spline",
+    "sha256": "4280761b3e3ecd23549b1380724b9976726f020babbd394e54abf71f4372ec56"
+  },
+  {
+    "id": "lib-database-arrow-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-arrow-down",
+    "sha256": "98f7784b419d628ef27ed3a5887c90c67c60ebca82d290bcc4589c21bd2d1f80"
+  },
+  {
+    "id": "lib-database-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-check",
+    "sha256": "7dcfcb2790c9a5d0e15f8e3be255ecb8e15a3909706b3be583b187b5bf320ef9"
+  },
+  {
+    "id": "lib-database-arrow-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-arrow-up",
+    "sha256": "b26375c575b44aa0a3f83be0ff63b9a76d426a2967488cf5d0e8e7eec48b562a"
+  },
+  {
+    "id": "lib-chart-no-axes-combined",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-no-axes-combined",
+    "sha256": "1bf284a384136503a2ad609c10cb9500e919184b7a424e92e15b905f16b220b0"
+  },
+  {
+    "id": "lib-database-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-plus",
+    "sha256": "b0a9dca3c42b22185a0cd91ccabe1954ce2a1a711611a11713f2d840e0bc00c1"
+  },
+  {
+    "id": "lib-database-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-minus",
+    "sha256": "be45fc2a188d4500f970c779a3ae52497826dafefdab7ba25f31d9dad3d8f765"
+  },
+  {
+    "id": "lib-database-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-x",
+    "sha256": "cce707058b308bbcbd4c6d39a15adcdf6beeaf12cbc612d4f7cf5ce0bb7ccca6"
+  },
+  {
+    "id": "lib-database-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-search",
+    "sha256": "d32f6c2192e28c85ea2de5f73e27b7d9d9c9b08c30e1b14902226dce2828e2f5"
+  },
+  {
+    "id": "lib-chart-radar",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chart-radar",
+    "sha256": "5c0b9537e927b8999b66120f8156810b65d8e6acf550f683f9ccef96f7f88403"
+  },
+  {
+    "id": "lib-database-cog",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-database-cog",
+    "sha256": "f54ecf3155c49f99691d16268a01474ca802e7e057daa62550c52bf730bb4564"
+  },
+  {
+    "id": "lib-decimals-arrow-right",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-decimals-arrow-right",
+    "sha256": "6ba4d0196764a32c0f967d50c878b4c2497f0a6721f91d1f02744ab5695565aa"
+  },
+  {
+    "id": "lib-decimals-arrow-left",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-decimals-arrow-left",
+    "sha256": "4f7ee5ea0af00b5ed90baaf0ff7722e529d735243112fea449f74d4e38aab655"
+  },
+  {
+    "id": "lib-gauge",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gauge",
+    "sha256": "719dcfc60eaa45c18fb7e90406e3792902d6fbbd8b4de622ebbdc37723e744b1"
+  },
+  {
+    "id": "lib-monitor-activity",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-monitor-activity",
+    "sha256": "993d4af90c4f5a0877e59d4164ade0ee9c6130ca188378a0320be1ef2def7a86"
+  },
+  {
+    "id": "lib-hard-drive-upload",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hard-drive-upload",
+    "sha256": "98a0bdb31d034ca74a0f063a94337a4ba4f912ba0671587ac10fafa86f6934b2"
+  },
+  {
+    "id": "lib-sigma",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-sigma",
+    "sha256": "83d5176ba4c7fd6f477c415953b367b397baf8fd73a426fc80c9a93d2ce619d1"
+  },
+  {
+    "id": "lib-square-pi",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-square-pi",
+    "sha256": "757ed6fc707290854dbc52a288e118102139ea1317c83a178be36313c0b94456"
+  },
+  {
+    "id": "lib-inspect",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-inspect",
+    "sha256": "2e45b67a14260550a069ab6e33731bd41771b44d64010a9fed1fe2cd0c162ff2"
+  },
+  {
+    "id": "lib-gauge-circle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gauge-circle",
+    "sha256": "4157fceadebfecd7002fad974d9e700aff44998fe679d55aaf70afe7c935c45d"
+  },
+  {
+    "id": "lib-square-sigma",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-square-sigma",
+    "sha256": "f92e99934640301518276e912b8d336176ad5c18fe1f19f668486446364985eb"
+  },
+  {
+    "id": "lib-table",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-table",
+    "sha256": "15f40a5841feea6751d88f1b67b06956bafda5c1a64f0212937dcc1a4a24675b"
+  },
+  {
+    "id": "lib-table-cells-split",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-table-cells-split",
+    "sha256": "a19121f5defd606119bba137ef829de07867ea4c8c27a8bc508d3aa3920585eb"
+  },
+  {
+    "id": "lib-table-cells-merge",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-table-cells-merge",
+    "sha256": "f46310023390cce260e49a9bc69d44f8ecafae6798b7920837ec9eba74e50a00"
+  },
+  {
+    "id": "lib-table-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-table-2",
+    "sha256": "fce8b0227c172e96d206f87ef998219ec5caef4b33135435166df1429686983f"
+  },
+  {
+    "id": "lib-table-config",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-table-config",
+    "sha256": "ae1133e13312723ea5272ad978647cedb9d165a77ccc90067643d8022b5d9fc3"
+  },
+  {
+    "id": "lib-square-radical",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-square-radical",
+    "sha256": "e528ecaf3e074ae1fbb517a8e46b45c9ec7a570ab9858404a5979e34955762bb"
+  },
+  {
+    "id": "lib-table-properties",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-table-properties",
+    "sha256": "1b5ad735bbaa39124a6c082afedb503c325aeed4e91699d0546e2c974378d15c"
+  },
+  {
+    "id": "lib-trending-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-trending-down",
+    "sha256": "9da7f80e68e126a8f229cff0eed6868f4957220f89c40b13f7439b96e407557c"
+  },
+  {
+    "id": "lib-trending-up-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-trending-up-down",
+    "sha256": "c502c43c2263e9db2429d9d4a225818c2e2ae28888244fb1f16c1dd4a4be15f4"
+  },
+  {
+    "id": "wallet",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=wallet",
+    "sha256": "0cf5f931b5942e917cc13921f07d5e6891aa304b71b6416b2c61c332310a06b5"
+  },
+  {
+    "id": "target",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=target",
+    "sha256": "abad43cb8d2b5082b95357fd06f7abae2cc5b8a413604ed640acbca70f1a7b35"
+  },
+  {
+    "id": "trending-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=trending-up",
+    "sha256": "17bece5550d189e2a7913a2cd0ddb86cbee38e73436bb990e78bcdbb75a39ac2"
+  },
+  {
+    "id": "receipt",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=receipt",
+    "sha256": "a62ade2d9f6e957b216cb4de5ef18def8e823850185ce8c3b3db9072dce3d337"
+  },
+  {
+    "id": "credit-card",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=credit-card",
+    "sha256": "7e20383e4f4f4e118e6aef8e68cee0ca1ff0671214047cac8c1fd07e823da33e"
+  },
+  {
+    "id": "percent",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=percent",
+    "sha256": "8bb65da0446c9e5f3568cea44180675713a36ab3c3f1b8dd8f45c76d9000e351"
+  },
+  {
+    "id": "landmark",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=landmark",
+    "sha256": "934275bb61934462190942a029548607065475153efb4a29141191760552c5a1"
+  },
+  {
+    "id": "lib-badge-cent",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-cent",
+    "sha256": "b4529849a20f37b04d2d36898a59764dff0f12abed45c50c39b1432b60ccd814"
+  },
+  {
+    "id": "lib-armenian-dram",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-armenian-dram",
+    "sha256": "83928afd2555906eaa95e5c5cafc66010200ef7ec12168d7cc4e5b6d6547f909"
+  },
+  {
+    "id": "lib-azerbaijani-manat",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-azerbaijani-manat",
+    "sha256": "a51a97832a01f151516a37f21932bf89a8b052db66c4dd8e417bd5c076225dbb"
+  },
+  {
+    "id": "lib-badge-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-minus",
+    "sha256": "17b9934de5d767b3f481fe9a1993f82d8842bafe2293fe0608544512629b4099"
+  },
+  {
+    "id": "lib-badge-indian-rupee",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-indian-rupee",
+    "sha256": "bd4ceff954e3d14ce6e7f1a50de7f8f0fd0394db2179853b1a30efd3975dc36e"
+  },
+  {
+    "id": "lib-badge-japanese-yen",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-japanese-yen",
+    "sha256": "b025e6c5a176fdd3cb8134cf4c3f577ad1d470bcfd9dc3bf43cf5b8beb86b0b4"
+  },
+  {
+    "id": "lib-badge-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-check",
+    "sha256": "4625ead33c0f2e7a1bee08be188fecb07447546561f0d538cfb2024fcbc3c69f"
+  },
+  {
+    "id": "lib-badge-dollar-sign",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-dollar-sign",
+    "sha256": "387dc28c17e7578782ced41b2deba966fc92ca0bcb7783395c87e7d482de9ae1"
+  },
+  {
+    "id": "lib-badge-euro",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-euro",
+    "sha256": "042c433bf03212597259892de2102078caa84e815dc8ba82534f8603db0e4d99"
+  },
+  {
+    "id": "lib-badge-percent",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-percent",
+    "sha256": "deb3c9a6b4192d29b5ffc99e6f3fb31c9bb22eb40a1db7073b5f6676599b97d6"
+  },
+  {
+    "id": "lib-badge-pound-sterling",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-pound-sterling",
+    "sha256": "e427f32363f4a7eeb6cc470fb2832728f04f45795a5c984ac2bb6183e1430f48"
+  },
+  {
+    "id": "lib-badge-question-mark",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-question-mark",
+    "sha256": "401a4d96444010e4ef828d5bada9782f540bb86c5bfd923222b78808a1b93eba"
+  },
+  {
+    "id": "lib-badge-russian-ruble",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-russian-ruble",
+    "sha256": "87e57b94ee3fc91cc695e2e9404a0cb47411692d07fa48ea0ba204c845fc6a0a"
+  },
+  {
+    "id": "lib-banknote-arrow-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-banknote-arrow-up",
+    "sha256": "0d0c5b8ee9f3196cc2ef1192b9f23d53efd12e42484ce99b0437278e1645e119"
+  },
+  {
+    "id": "lib-banknote-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-banknote-check",
+    "sha256": "f9c1cea618b1f0b9835f6d5fd899a76f20fdc95cd8046ef552c1a52261f6917b"
+  },
+  {
+    "id": "lib-banknote-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-banknote-x",
+    "sha256": "f68a07d799c9bc342df6846d88f898a412c7fe0a5e161cf4942447a2eb03f62a"
+  },
+  {
+    "id": "lib-bitcoin",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bitcoin",
+    "sha256": "f54f0b1b4b2ae786ec9e5c7d601062bcc06df5f69df7403c20d0cb3f11a4f282"
+  },
+  {
+    "id": "lib-bangladeshi-taka",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bangladeshi-taka",
+    "sha256": "86608bb67062fb9fd3ee0e874cd19a6a3117b72bf06b611ce8cbe7ea393fe7e5"
+  },
+  {
+    "id": "lib-briefcase-conveyor-belt",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-briefcase-conveyor-belt",
+    "sha256": "d8ca39b899f4ca3e2c8035afcebbd82710a5e8c53fc8d0cb1e90919c1e332601"
+  },
+  {
+    "id": "lib-banknote-arrow-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-banknote-arrow-down",
+    "sha256": "bf254695fd8e6f4d231f30269ff2e0f60d9e619c04c97d0c85d54191d6cf7633"
+  },
+  {
+    "id": "lib-badge-swiss-franc",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-badge-swiss-franc",
+    "sha256": "711796129688e721fda65cd9c5d54c214854bb29f218de10b7ca1cb13379a7ef"
+  },
+  {
+    "id": "lib-banknote",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-banknote",
+    "sha256": "0e30cd9242614bf2eb6ce30676a0677dbb8db4c624d642eee098c9ba79f92316"
+  },
+  {
+    "id": "lib-barcode",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-barcode",
+    "sha256": "477c3b6cfdc9c1ee81a027b3fdc70746fce684c52db82c255b450bb94231e076"
+  },
+  {
+    "id": "lib-circle-dollar-sign",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-dollar-sign",
+    "sha256": "2f3f7006832c59b11410fb6a24734f3fdca1970f129087f48c2cac36b29a2ab3"
+  },
+  {
+    "id": "lib-calculator",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calculator",
+    "sha256": "2972d65dc48454c9a6b96d9b47f8d43cbb11333df67baee407ba6e034e579e66"
+  },
+  {
+    "id": "lib-belarusian-ruble",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-belarusian-ruble",
+    "sha256": "e85d4848fae7df7a6d1236f0d3bea1eb942641174e41c83eac0fe94794c92f35"
+  },
+  {
+    "id": "lib-circle-pound-sterling",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-pound-sterling",
+    "sha256": "5607f541404a5e102c1f75aa15771a563e8d55f93271a049310c83680db30eda"
+  },
+  {
+    "id": "lib-coins",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-coins",
+    "sha256": "d18304e9f01065ddc8f0d853dbc140172dcb628846c9e791abf3b4091502c2b0"
+  },
+  {
+    "id": "lib-certificate",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-certificate",
+    "sha256": "f035179af8d40f47ff58f618070a46933be107bbd275d7f6ecdfc25abf7db4f9"
+  },
+  {
+    "id": "lib-credit-card-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-credit-card-minus",
+    "sha256": "db73c81368cbab8210195fdeaf8a4636b135cdb4076ae2795bf5a4b7c1bf566f"
+  },
+  {
+    "id": "lib-credit-card-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-credit-card-check",
+    "sha256": "b45348c0162fcc4991785149f23c3fe46f4f7fe202ea1df8c1ce1fff5c6dac7b"
+  },
+  {
+    "id": "lib-carton",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-carton",
+    "sha256": "a501c1c22923495ea12d2402555177613dab8376abe6a574865277148d998c09"
+  },
+  {
+    "id": "lib-credit-card-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-credit-card-x",
+    "sha256": "4cdf883f144021fc3398e06b221c5827d3532ebfcd66d6ef3595259a199521af"
+  },
+  {
+    "id": "lib-diamond-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-diamond-minus",
+    "sha256": "5b6c8264a52aabede20df8a065aa8aa8cb09af88afcff090d9b0f12f353380f2"
+  },
+  {
+    "id": "lib-circle-euro",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-euro",
+    "sha256": "41a7953270694e567b4b70fc4ce51ae417342eab91737d86cf62bba7bee4beda"
+  },
+  {
+    "id": "lib-currency",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-currency",
+    "sha256": "aa30ba3a22c70eac052aeaca3fd6c811823112d6b4d9b5b04fe6f35794000aa2"
+  },
+  {
+    "id": "lib-diamond",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-diamond",
+    "sha256": "021f0c47a8c1c75ab71bcaaca87005ce8bb376c3a7ad4e9cd268d7234144a2c9"
+  },
+  {
+    "id": "lib-credit-card-reader",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-credit-card-reader",
+    "sha256": "c14fc1d9c481ff2520f8a8727be99c42647628e53b4e8d63563fc0e86cf136b8"
+  },
+  {
+    "id": "lib-credit-card-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-credit-card-plus",
+    "sha256": "25bf34ff4d6a8b9a4594c1786fa5cada3a7a1e1cc45b024432c6fcf0a2975c58"
+  },
+  {
+    "id": "lib-diamond-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-diamond-plus",
+    "sha256": "f6ff0496c488dfe19c166b0a98ec23db3c05f82d393188fee20ef95dd7f48e8b"
+  },
+  {
+    "id": "lib-dollar-sign",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-dollar-sign",
+    "sha256": "3229e84cf07e4032e5bd8c289bf2fc205fa5c5392b1795e99137726f79314398"
+  },
+  {
+    "id": "lib-equal-approximately",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-equal-approximately",
+    "sha256": "6b66dd5a7d96bfb332c99f06170c955a14801d18853f92ae4ec375edb2a99e84"
+  },
+  {
+    "id": "lib-emirati-dirham",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-emirati-dirham",
+    "sha256": "dbff076fbe978c293a0228bada0f5602d0a8102b520bed6ddd214af3a7bed0a7"
+  },
+  {
+    "id": "lib-euro",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-euro",
+    "sha256": "bd4c58ab36ba6e8f1ff6608b0f377349c42d1031cd99b856fd33174190bb9405"
+  },
+  {
+    "id": "lib-equal-not",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-equal-not",
+    "sha256": "0d58f34f80a0f975c295562146eaedeeaad04d40949d0fe46452d4fb7cb22df7"
+  },
+  {
+    "id": "lib-equal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-equal",
+    "sha256": "0040f3a4bda0b35e77f653092b03aafa8a5515b2ce088590880d5ac36e9947a2"
+  },
+  {
+    "id": "lib-file-chart-column",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-chart-column",
+    "sha256": "816188e9dd1791c5c2bca42e9bf63efcf948cef084937ba77b702c9a9a399f9a"
+  },
+  {
+    "id": "lib-factory",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-factory",
+    "sha256": "412a4f42e87a6375c739cfcc2bbcd7f2ebeccc16726e8ef18750714c36ad9ce7"
+  },
+  {
+    "id": "lib-file-badge",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-badge",
+    "sha256": "3fac9a20360e835f5c35c03541a63ca2f9dda45bac41d48d3da172481e831a2c"
+  },
+  {
+    "id": "lib-gavel",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gavel",
+    "sha256": "4e9986e95deadcc4c04a8b48096a2b8ed99845ed734865e288be0b136c4e0136"
+  },
+  {
+    "id": "lib-georgian-lari",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-georgian-lari",
+    "sha256": "41d416ad607356b4a8b4249138817c19152069bf71559e88514f22e131d0b1bf"
+  },
+  {
+    "id": "lib-gift",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gift",
+    "sha256": "4dd728d96c337e652558ac7c868390d216ed42e160e9527233642729bad99c34"
+  },
+  {
+    "id": "lib-gem",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gem",
+    "sha256": "eed48f0e819609aec2fcd1d1aca9b8600ce0f87220530a95298daf81455e095d"
+  },
+  {
+    "id": "lib-hand-coins",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hand-coins",
+    "sha256": "373fd9a09acecb2586755823fec32bb0aa4618b7e0ef88da765081c8f5ad4d4d"
+  },
+  {
+    "id": "lib-groceries",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-groceries",
+    "sha256": "681d73f2e1bf575061cd9581aed1685a4558023c66ea39e40b2f2cd95f3f0496"
+  },
+  {
+    "id": "lib-kazakh-tenge",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-kazakh-tenge",
+    "sha256": "d0d286a8869a7d3cecb06ea99b9d932d5289af9b7f847c54b3a30faffe23867b"
+  },
+  {
+    "id": "lib-indian-rupee",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-indian-rupee",
+    "sha256": "118cf6d5457f68be07e585e10533782a09546046fe8b2e08d863f95a719a7922"
+  },
+  {
+    "id": "lib-japanese-yen",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-japanese-yen",
+    "sha256": "346c9c0aab5aa806ca50b86d5c1e84aabe84ba7696d74355c71d9594352ef71e"
+  },
+  {
+    "id": "lib-package",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-package",
+    "sha256": "dacb44d8840fd16edcadf3e1a33c7d1e05c917a918707aa143e8ce53437dc11d"
+  },
+  {
+    "id": "lib-nepali-rupee",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-nepali-rupee",
+    "sha256": "bf27b9b95d469bc81e8d1f4b8a6be42eadb81aa3127632948b4a86907493130d"
+  },
+  {
+    "id": "lib-package-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-package-check",
+    "sha256": "30249803d22a1421ef65362e3691a92399c9db635dda4b04f26f7ad3f7561ebf"
+  },
+  {
+    "id": "lib-package-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-package-plus",
+    "sha256": "e6ff58b1f19d1d74f6d265a46fca3f4ef847d6f34f9267a5938100ecdc0804b8"
+  },
+  {
+    "id": "lib-package-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-package-x",
+    "sha256": "bc204496398cf99d7f00ed81b1e6c1335e7cbfa18b150a0c20e44cc2f0b82ea8"
+  },
+  {
+    "id": "lib-package-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-package-minus",
+    "sha256": "1d1ca64a1b24ca4abc6eb5e131c892c83444a8a9bf0965ff380504293b5f447c"
+  },
+  {
+    "id": "lib-package-open",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-package-open",
+    "sha256": "eca3b41233b8f3139fec2aca205db7947a714a1c2cc578d5863f25a1a4321921"
+  },
+  {
+    "id": "lib-handbag",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-handbag",
+    "sha256": "ae0205f4ffada00b783141b13e1cac0de8bbee68692c886ce4bf14bdfe9e8247"
+  },
+  {
+    "id": "lib-package-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-package-search",
+    "sha256": "614519a86fea9547c4b69a4efc45cc0b3a614f89228efa01debb47ebea9f8bc0"
+  },
+  {
+    "id": "lib-package-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-package-2",
+    "sha256": "812b4fa6260b8600baa3fc141ba88e9b39e2fa677a9a4aa1eafb4504c0b727d9"
+  },
+  {
+    "id": "lib-paper-bag",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-paper-bag",
+    "sha256": "01f8d76f6da9e9c6da4c99399af6b4d4cb4080a9c4c131fa0b64f68326f8a600"
+  },
+  {
+    "id": "lib-repeat-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-repeat-2",
+    "sha256": "15dd89c627c5f925124116b2db0c6b007f59f01d6f952ff6f924499e280e6e99"
+  },
+  {
+    "id": "lib-pound-sterling",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pound-sterling",
+    "sha256": "afa53d01552d5bc03cc5ff22ddf167acdfae5b2d7b4dd90f5c4e46219d5e73a4"
+  },
+  {
+    "id": "lib-receipt-japanese-yen",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-receipt-japanese-yen",
+    "sha256": "cd42ade5c31bff4e83f50791099b509052fcb6d2606edbdd27040a7a9b56f5f4"
+  },
+  {
+    "id": "lib-saudi-riyal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-saudi-riyal",
+    "sha256": "b1de97502eda9288c56d559bf144beed2aff5f5ab8e95f6e84018173d82dccf6"
+  },
+  {
+    "id": "lib-russian-ruble",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-russian-ruble",
+    "sha256": "f2461eab54ff17eda886964b39ca9589776ab6bb9be29d73af34f89685c8d330"
+  },
+  {
+    "id": "lib-receipt-euro",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-receipt-euro",
+    "sha256": "69b6053d3417906bdf6f55be5a253c3dd7d39df2a5b36e17bb2ed1327771423b"
+  },
+  {
+    "id": "lib-philippine-peso",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-philippine-peso",
+    "sha256": "8fe3cb8a75f1677f3341447675c6caeacd6e1c1db1d72a66f71a723144a3ed4c"
+  },
+  {
+    "id": "lib-piggy-bank",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-piggy-bank",
+    "sha256": "1e9a8f9470b1736100af71d0d80bb49ca6f22a5530e4b78a305746ecb4a6c3b9"
+  },
+  {
+    "id": "lib-scan-barcode",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scan-barcode",
+    "sha256": "b68f8997eef026cd6423a94e62c7b295fcf6f8c3ec02836860892551fcb54ff1"
+  },
+  {
+    "id": "lib-shopping-cart-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shopping-cart-plus",
+    "sha256": "41fc0266fd4ccc6ece3db474a0a9714a75085e069ea05f1596a336d6ba3aad07"
+  },
+  {
+    "id": "lib-shopping-bag",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shopping-bag",
+    "sha256": "0b409ee7a1b2b0aeaab1c67758f25cd122ac8e0f33f09b5ac77fd1ad8e6dd4d4"
+  },
+  {
+    "id": "lib-swiss-franc",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-swiss-franc",
+    "sha256": "ab19bcb6e6500966be0ee5235982b84894c06d7efd172bcdf934629facf4344d"
+  },
+  {
+    "id": "lib-shopping-cart-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shopping-cart-minus",
+    "sha256": "d60ae160cc8a6d8918c9af2aa69712eb871aa211647efd1d32efdd21d3fb4fa7"
+  },
+  {
+    "id": "lib-store",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-store",
+    "sha256": "04ae38210944560032b88eebbceff165755ce10df37c315ed3e7b6229b36d2a1"
+  },
+  {
+    "id": "lib-tag-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-tag-plus",
+    "sha256": "9b01c8bcb538c85929525102230a69c53d5461a9b98b972cf6c45f04d9f72c8e"
+  },
+  {
+    "id": "lib-ticket-percent",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ticket-percent",
+    "sha256": "71407237b187d126d20e136f68221d62f21b5c9aaf0cc840061b5cbdf47a9450"
+  },
+  {
+    "id": "lib-ticket-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ticket-check",
+    "sha256": "08a9c05c42d4e152f686d15a11ba51ecf1d1677b514872c097e87c5f2c9770d6"
+  },
+  {
+    "id": "lib-scale",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scale",
+    "sha256": "10baea3d4b4e50c2ff65686801e20d33b734b379f38514c1991ead8ad1725d40"
+  },
+  {
+    "id": "lib-tickets",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-tickets",
+    "sha256": "e38b2eac754a21bcf2ee3a008a53213a1a7f7b9c89e4b75fc90b714271a6b8c9"
+  },
+  {
+    "id": "lib-shopping-cart",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shopping-cart",
+    "sha256": "db65392ca7e7930c3774b3101903e83462bac51997a7c68de6d5a0e9cdcf1548"
+  },
+  {
+    "id": "lib-tickets-plane",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-tickets-plane",
+    "sha256": "c0c2943972ace94525110ab40e5f52401c6f440d378e83a87db85da7736b007a"
+  },
+  {
+    "id": "lib-ticket-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ticket-x",
+    "sha256": "88405fbf1c6554ba3e88b2f65c177f2fa51acf7d1d7cbe199e0ca3b50a85fb1e"
+  },
+  {
+    "id": "lib-truck-electric",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-truck-electric",
+    "sha256": "29e1d6172c08fdccef2f4b7d5c409b65a2d7cd000d233b771bcd19740c911a04"
+  },
+  {
+    "id": "lib-trailer",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-trailer",
+    "sha256": "ced73b6c004b338367a89ca8dd212488c06507bce9b4f53834ca83a79931445b"
+  },
+  {
+    "id": "lib-vault",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-vault",
+    "sha256": "32e0250fab6064c76cf3ef452b25f0d2df459b493031567479fa94b9e75a1fcd"
+  },
+  {
+    "id": "lib-vote",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-vote",
+    "sha256": "95013564dc6f795fb2de5c232a5678e3a759723d4f55eb44a213764881234d2e"
+  },
+  {
+    "id": "lib-truck",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-truck",
+    "sha256": "4004f5d39c03bd395fd9593167cb5f67682538bdf91943f8921219105f4428a0"
+  },
+  {
+    "id": "lib-tag-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-tag-x",
+    "sha256": "192d49c0e64a6982097c5af519339a6b5b13d7f839bc3442eafbe813554e84b8"
+  },
+  {
+    "id": "lib-van",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-van",
+    "sha256": "4815f0f88f90edd060bdaca3e42733611853b140dac044e672a85d108b7c2c35"
+  },
+  {
+    "id": "lib-ticket-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ticket-plus",
+    "sha256": "75a750bbd86ad1107aac84638048a7e27a09addca5a75e7575e2ff93821b5fb4"
+  },
+  {
+    "id": "lib-wallet",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wallet",
+    "sha256": "b8f48b98cefe8b0646d3c8b4b550d81877ebdb0bd211ed47d8a6fd310678fc1d"
+  },
+  {
+    "id": "lib-wallet-minimal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wallet-minimal",
+    "sha256": "1e39b3b543ced51e814e041f3512bb9fbc759d627a986fca0f185fe90a109c2d"
+  },
+  {
+    "id": "tag",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=tag",
+    "sha256": "519c5c979086f94d515335594b7dbf2c5e695540e895042a4f10abd68052a764"
+  },
+  {
+    "id": "lib-warehouse",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-warehouse",
+    "sha256": "d0a4a4929d7fdaf08a89931eb00c3673477e986bbc155d2f69fd19d6b0d566c3"
+  },
+  {
+    "id": "tags",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=tags",
+    "sha256": "9889099524e0c72e4d8f0e2f7c584a18d029c087dd524f8a83af8c2b20c21d57"
+  },
+  {
+    "id": "file-check-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=file-check-2",
+    "sha256": "8f36aff42ee186275b06e09c1cdb093c584a6355e9b971b638b986db4d4c5e22"
+  },
+  {
+    "id": "book-open",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=book-open",
+    "sha256": "fa2804b4bef10a113c7d43f8488e535ade5052d17804d75e5569722ba25c8693"
+  },
+  {
+    "id": "bookmark",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=bookmark",
+    "sha256": "e0aa36a7368f80ff916c00d6a43cd835e30412a61dc8629f7fb6590bba4fe0f2"
+  },
+  {
+    "id": "wallet-cards",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=wallet-cards",
+    "sha256": "62e43116611f883518a509daadaa5b0d32b0842279083d8b163cae2154854ad0"
+  },
+  {
+    "id": "lib-archive-restore",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-archive-restore",
+    "sha256": "ac7a35b6260cde8a7a4b3cec4c188a2e890584291af6f3c5006073a70f588540"
+  },
+  {
+    "id": "lib-book-audio",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-audio",
+    "sha256": "7350e89b951371b76ad0316e3cfd2ed74553c77f8560140514985fee6627ff27"
+  },
+  {
+    "id": "lib-archive",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-archive",
+    "sha256": "e27f7cc3d24353f774cddbd6b9085334bf82ef5644236cac40e73fdaefb684d8"
+  },
+  {
+    "id": "lib-book-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-check",
+    "sha256": "2061ba8b183cdaa817c72540031a83b818d6bfb7e0f12b1b4034f7c40d44bdca"
+  },
+  {
+    "id": "lib-book-heart",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-heart",
+    "sha256": "4be64967c4e4e80092ca79475bad2e6651019f08047174f28d8e5b3476985a20"
+  },
+  {
+    "id": "lib-book-headphones",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-headphones",
+    "sha256": "a8a361d5cf1030f9c6f2da1daf53550a70ecd4d9d8b9d3242e6c00d14adc8b9d"
+  },
+  {
+    "id": "folder",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=folder",
+    "sha256": "f9d5d59cf80d62290c9900463214389362e21138003ecbba7d6c5f02d7d6d7a3"
+  },
+  {
+    "id": "lib-book-lock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-lock",
+    "sha256": "fed774369f39d05927da40fb50ed79f346973880905462f66256edf875da6dfd"
+  },
+  {
+    "id": "lib-book-open-text",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-open-text",
+    "sha256": "422e61ca44f1123df88491bbdc66469321c5aef7ec0c216faffb5c40ce881a26"
+  },
+  {
+    "id": "lib-bookmark-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bookmark-check",
+    "sha256": "bd1c01936e08d70b330eafaa99112f8c364cf48fd3e7cace88a01188717f0bfb"
+  },
+  {
+    "id": "lib-bookmark-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bookmark-plus",
+    "sha256": "665111df20909a814d064d8aa74454f81e17ef9d87b0d43f6f3a0b8c044ec10d"
+  },
+  {
+    "id": "lib-file",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file",
+    "sha256": "b8f3828af18a65bd4c976409c91e168f99340e4364e5400e60fdf05c81be476c"
+  },
+  {
+    "id": "lib-file-archive",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-archive",
+    "sha256": "56b2da9f13baa952e6b89509a00a1398bb0acf8312b8297319e1b7ed5ba6f38c"
+  },
+  {
+    "id": "lib-book-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-search",
+    "sha256": "6bd63dee3bf0d77173ba87b84c30bd67babc46568a9e9a1b23ef0339510d26af"
+  },
+  {
+    "id": "lib-book-marked",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-marked",
+    "sha256": "822210040bf7a7c7e6c2948fb42cafc64af2f874261a9488811559fbd082ebb2"
+  },
+  {
+    "id": "lib-book-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-plus",
+    "sha256": "b5b9a9de39cb3a30015374d0085aec449395bfdc3ad341d77087a4984e5c4c1d"
+  },
+  {
+    "id": "lib-file-audio",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-audio",
+    "sha256": "790d7aa9304d564a697b3083ccbddf9e3cb555057c665430406210a4f936712e"
+  },
+  {
+    "id": "lib-file-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-check",
+    "sha256": "1dbf667350dfab944b63e2444638e130772256e9dfc9339e8d5ea0ded11b9e2b"
+  },
+  {
+    "id": "lib-file-code",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-code",
+    "sha256": "72509aa6b1bf94751c0dd76d38d2091fc8cb687d4b635a8cf20874939a915d3b"
+  },
+  {
+    "id": "lib-file-chart-line",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-chart-line",
+    "sha256": "e7283ebc184f855692e6678886d8711989aabe2fde988b8330dfef79f6038dd2"
+  },
+  {
+    "id": "lib-file-chart-pie",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-chart-pie",
+    "sha256": "7fb4050454e40134210b99f0c0322f9c7325784b70a99697aa226b239b402f24"
+  },
+  {
+    "id": "lib-file-clock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-clock",
+    "sha256": "432a4865afeffd374eef6444976f13729b2a69a9ad8e2cc51ae4d72b7b788ba9"
+  },
+  {
+    "id": "lib-file-cog",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-cog",
+    "sha256": "dd9835a2475e8693485b0c7ccbf94bb966919d4dbf2b198d794297ceba14fe86"
+  },
+  {
+    "id": "lib-file-diff",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-diff",
+    "sha256": "13487c958f203dd51c7f0c36b8795e5f1f8f8354e3bfc1c9f5239b3e2a376e76"
+  },
+  {
+    "id": "lib-file-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-down",
+    "sha256": "18c8dbfed659c8f914afde7ec3d945f72ea4ece14319b4b0ceaed19e58c5ce8f"
+  },
+  {
+    "id": "lib-file-image",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-image",
+    "sha256": "446c13ca3d37247917fc695e72ce6945da04d534851c34df19a8dc42819766be"
+  },
+  {
+    "id": "lib-file-heart",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-heart",
+    "sha256": "edfa8ec59459c76900b6e41f51f986cfebf3d169bb73fd46bd924e198c805a18"
+  },
+  {
+    "id": "lib-file-input",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-input",
+    "sha256": "eebd911359d31304733bd260b4b5be139b4de75ff443c3d630baf34f97b58180"
+  },
+  {
+    "id": "lib-file-key",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-key",
+    "sha256": "43f78bca174afe9f0220dcf4c4d525c9a9d83d4bb99754b9d85c48a3d37a043d"
+  },
+  {
+    "id": "lib-file-database",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-database",
+    "sha256": "7cb546adf2aa5bfeca08dc5c935b3e885d680c0dbc9b20a3d7a445ab4d0147a5"
+  },
+  {
+    "id": "lib-file-lock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-lock",
+    "sha256": "a5494b5e49d9e4c6a02884fa28cfec4f65f0e3e11aa2b58870eb5b07cf873696"
+  },
+  {
+    "id": "lib-file-output",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-output",
+    "sha256": "caf398306ac9166f2496cdb9f53eeab16f0f9b9c8139a840d0787683be097448"
+  },
+  {
+    "id": "lib-file-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-minus",
+    "sha256": "d266aa2699d3702bc5c7f14cf0bf22d3639c233058292ac419c91dada59fe083"
+  },
+  {
+    "id": "lib-file-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-plus",
+    "sha256": "9a7e5083b4fbfc8f0141384bce2714cd5783cc06715144fd1b0a91e89b7bed8c"
+  },
+  {
+    "id": "lib-file-json",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-json",
+    "sha256": "f91d0dcfc69aa741ee3188ac268ab20ba7c634ea19dc31b8b734023c7bafc83a"
+  },
+  {
+    "id": "lib-file-music",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-music",
+    "sha256": "3cb19ea784062fd25bcc91171a28a249c72a36346b3f1b26694a55991d280209"
+  },
+  {
+    "id": "lib-file-question",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-question",
+    "sha256": "2efae7cd1ba0ea51f2c2010aaa427a16edd00295ccae508f6adafab2949ce946"
+  },
+  {
+    "id": "lib-file-signature",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-signature",
+    "sha256": "9721ad7f248bc129045b148a3b367d6904e87458470109fb851f72fe0d684deb"
+  },
+  {
+    "id": "lib-file-sliders",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-sliders",
+    "sha256": "9b80ea75ed90b626eec11ec4d1fbec680ca97ce00c5b9f69ff09e4e6d233a602"
+  },
+  {
+    "id": "lib-file-scan",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-scan",
+    "sha256": "c6694f217d4b04f4098b5e76a302334813ea97b636dffcbe47a632788ca61e0a"
+  },
+  {
+    "id": "lib-file-pen",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-pen",
+    "sha256": "bebaef700406b90d3349a29d02d9335043aae7aff87d93b3b0451935c51cf4e2"
+  },
+  {
+    "id": "lib-file-spreadsheet",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-spreadsheet",
+    "sha256": "8d026557a526b3bf6140959f1b20f788b10ac24c13df3e80b42ad9f55f83f03b"
+  },
+  {
+    "id": "lib-file-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-search",
+    "sha256": "56452c5197ca238063e54d1fdcb5d45bd40d16a45a2f078d1005bcede5965e27"
+  },
+  {
+    "id": "lib-file-terminal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-terminal",
+    "sha256": "fdcb93a2a5dc87d5c19539f6bb87d18a3ec3fcf1bb7323cce5e65c80b27f2667"
+  },
+  {
+    "id": "lib-file-user",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-user",
+    "sha256": "b540380e85647a82a4e02f381eac1684fc1e8e5e78a4f29fdc12a4923cb2b292"
+  },
+  {
+    "id": "lib-file-type",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-type",
+    "sha256": "91b7029e7b4e7ada8137be587cc68e82f396a58ba5aa01669402438b49e8289c"
+  },
+  {
+    "id": "lib-file-stack",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-stack",
+    "sha256": "7b83146de295a16979565d9dad984ed709a9ad24856122312ee0303b02cc70d1"
+  },
+  {
+    "id": "lib-file-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-up",
+    "sha256": "1eb9ed9812f1b196d581c8c57cd18c46f27547cddfdfdb0e88477b90391123d9"
+  },
+  {
+    "id": "lib-files",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-files",
+    "sha256": "fff6835953c9b2fdf14b72f4733e2aee98016e88a1c10f8c28ba976e7d34596d"
+  },
+  {
+    "id": "lib-file-warning",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-warning",
+    "sha256": "0fe3bde29b67bf42f353967c5ade9e3b0f8cf2df0230454002a0970b752cac70"
+  },
+  {
+    "id": "lib-file-video",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-video",
+    "sha256": "42bf0a5c9bfdf68186942609f80c85506d68cd87c8b2ba9984e3b6e227049b3f"
+  },
+  {
+    "id": "lib-file-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-file-x",
+    "sha256": "0be5d71e829cbec6867864e63b18d07c87d107fd87a6cd0320c272527f1720fa"
+  },
+  {
+    "id": "lib-folder-archive",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-archive",
+    "sha256": "736c6f2c9f40d6d912384a5a29b2a8693badb60a9f74cd0af580e8969594e4fe"
+  },
+  {
+    "id": "lib-folder-closed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-closed",
+    "sha256": "a3f7f39a0516089fd972ff479d8f0c1a676c72678de591139208dfdf5a272635"
+  },
+  {
+    "id": "lib-folder-code",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-code",
+    "sha256": "3f002cccef981d1a4639c11a6b21af062110087b3a3fb162cd2d5d5780ae0a39"
+  },
+  {
+    "id": "lib-folder-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-check",
+    "sha256": "3693fce4150c14d05b5534ca7b046e28a441c2bbe83b14ac12ff93f196504d18"
+  },
+  {
+    "id": "lib-folder-heart",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-heart",
+    "sha256": "529712f7566d2427a77c0ddadc3ec829b6ee39e597abd0204f296a32ef71991d"
+  },
+  {
+    "id": "lib-folder-git",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-git",
+    "sha256": "83d329a5bcf7be35982aba354a611bfd56387132b8b333075c73c6bb6c49530e"
+  },
+  {
+    "id": "lib-folder-lock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-lock",
+    "sha256": "72f14b2c8d79b5f69197f9ec4eea49b727008a701612e1ab0b36c261131566ff"
+  },
+  {
+    "id": "lib-folder-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-plus",
+    "sha256": "9dec4c6d0b2ed32bf9b9d67e15b29a7a973e55729c09aede61b63ea6b0e6c4c0"
+  },
+  {
+    "id": "lib-folder-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-search",
+    "sha256": "4267b080ae0623a2c8c162c5c2c9890ecd4edbf2c1f4ab39e90833736f00ca64"
+  },
+  {
+    "id": "lib-folder-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-up",
+    "sha256": "43057005bf4606dc82abf5de90831b04faf7ec7ef606b9d573e3f0676d8c815f"
+  },
+  {
+    "id": "lib-folder-sync",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-sync",
+    "sha256": "5a8d7fbb53fe9c4a5aad6433eb25bbf67d7f07e55b576ec9470fc7e76cf61d2b"
+  },
+  {
+    "id": "lib-folder-root",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-root",
+    "sha256": "96ae2697c0177045b8efa3feddeebef80e163957a41f420fa83a6efc561fc1c8"
+  },
+  {
+    "id": "lib-notebook-pen",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-notebook-pen",
+    "sha256": "a8df4b750987473204a1281dc9fa4d10b027ab4b3b567d028cfb99ef50d70306"
+  },
+  {
+    "id": "lib-library",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-library",
+    "sha256": "bfde886b6d1e367429f948712ba82456453e246f389a5a4203898341964c737a"
+  },
+  {
+    "id": "lib-newspaper",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-newspaper",
+    "sha256": "6e199628247fd417e965ac434a2a7cd99957e9b5a4d46e7b05335093cdcad980"
+  },
+  {
+    "id": "lib-notepad-text",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-notepad-text",
+    "sha256": "83a2d9528ee4c34a96ac9dc9955f77adb088735b0a91abc9a7ff7d889994552c"
+  },
+  {
+    "id": "lib-folder-tree",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-folder-tree",
+    "sha256": "1a6435084541c7780f605958d6abdc83ef411af0581595f743b6d904038dd8f0"
+  },
+  {
+    "id": "lib-library-big",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-library-big",
+    "sha256": "02af4eab8c9c939501bb34890d2f997487e8b5ae57cdb2e1ad93762e79b7bb21"
+  },
+  {
+    "id": "lib-notebook-text",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-notebook-text",
+    "sha256": "8761bf05cf90480ba6e5f7b997dcce207ef5b37468d3f04b4abb59574cab669f"
+  },
+  {
+    "id": "camera",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=camera",
+    "sha256": "648a192372f3627e1e648cb94d09c0b0eb03db3076fb45a44d0b56b7bfe06ce1"
+  },
+  {
+    "id": "lib-paperclip",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-paperclip",
+    "sha256": "88ea49f5249c4b624ba2268d37a2a644460d563159c0d456def30c19e8834b60"
+  },
+  {
+    "id": "image-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=image-down",
+    "sha256": "61537e7922d3e264a0891a4e4e2bf8da7d2b813d00b0b77ab5c1eb6780201e7d"
+  },
+  {
+    "id": "lib-airplay",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-airplay",
+    "sha256": "1c9f3d2125598778bc17e719fc7c81cc7ce37c9f7663843ae55f5e23ed709f04"
+  },
+  {
+    "id": "lib-sticky-note",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-sticky-note",
+    "sha256": "2a6ce4090abc1b8ceed60564956ff5bf7b9cdb5388a04e75fad371af6d7627a7"
+  },
+  {
+    "id": "image",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=image",
+    "sha256": "8f546e56824c1dd4efd6ce516f3aa49d1df859840aafac742fc9826464bef183"
+  },
+  {
+    "id": "lib-notebook",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-notebook",
+    "sha256": "e161463884f086e3af6ae58af402584ecc91d0a5ad89aa529f21bfaa1d285a2d"
+  },
+  {
+    "id": "lib-camera-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-camera-off",
+    "sha256": "fba05f05f7dd3e785126220f50fd4498284163db2f0fa3b9e18c69e71a29e28e"
+  },
+  {
+    "id": "lib-brush",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-brush",
+    "sha256": "208e20c76b1a2ec3fcfaa07073d9f114a78441a1ae2f450f0944829a0ecfc463"
+  },
+  {
+    "id": "lib-captions",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-captions",
+    "sha256": "81f7c61e136eed7cba0196cbc8534c2155c1fd3378d6b93d90fd7d2b30ee326d"
+  },
+  {
+    "id": "lib-cassette-tape",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cassette-tape",
+    "sha256": "a5a7d33a3a85daabd472b85d12e4478d009a8dc217805d3b583d0deb6a2ec8f8"
+  },
+  {
+    "id": "lib-crop",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-crop",
+    "sha256": "acb01557a02d65e50e9ded431551357cb68fe264c37f29b94b165f71992d1bb7"
+  },
+  {
+    "id": "lib-aperture",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-aperture",
+    "sha256": "d28c5b283f6083432e4037cf091b78fed96e53c5efb3c1d841b0ddf70adbca9d"
+  },
+  {
+    "id": "lib-cast",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cast",
+    "sha256": "bf053f3fc13f6950e117ad01228a1b0bf2b02b0222bc6558be554205226f020b"
+  },
+  {
+    "id": "lib-fast-forward",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-fast-forward",
+    "sha256": "01b051433d6a94d85c4cf29af7f17827fa72dc0cf6647f25336695626ad61510"
+  },
+  {
+    "id": "lib-gallery-horizontal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gallery-horizontal",
+    "sha256": "3cce583b289f0f28a51b3d9b3e722db8f2a9524b6f2c153fd821ab01408824ae"
+  },
+  {
+    "id": "lib-film",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-film",
+    "sha256": "8afc43353ecd4ee023d058376898e237f0fd78ff79957cde7fad4c20f792fdd1"
+  },
+  {
+    "id": "lib-disc-album",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-disc-album",
+    "sha256": "612c5376911393e8e1f1f46e999b75b21fdf916b4c5016ae7d47841ef80f3320"
+  },
+  {
+    "id": "lib-eject",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-eject",
+    "sha256": "ac281202ba89516aa6909ed43e3bc73d338f028e63926264e92a594dd228fcf2"
+  },
+  {
+    "id": "lib-headphones",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-headphones",
+    "sha256": "44638b34c35a67067f5263b9f4a5eb068430ad0b09d276554a935d129fd02309"
+  },
+  {
+    "id": "lib-clapperboard",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clapperboard",
+    "sha256": "193eea5ca40fb11a78c0cf475ce18ce2468f8cc924e059a9202773b4e7092a31"
+  },
+  {
+    "id": "lib-flip-horizontal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-flip-horizontal",
+    "sha256": "493b373b2d6a472e0b9bdc22c38e255123826e0c0733b608cadfb14fd2a6d775"
+  },
+  {
+    "id": "lib-gallery-vertical",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gallery-vertical",
+    "sha256": "3a246d245b6e19b193bc543383bda457587da5fcba21258b6256327a6ee6c3bf"
+  },
+  {
+    "id": "lib-headphone-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-headphone-off",
+    "sha256": "50eea42c41987afc0d3275936a860bda0dc58f6ea1ca1c5dc91c6ff642bfecf3"
+  },
+  {
+    "id": "lib-image-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-image-off",
+    "sha256": "013cae1c48475606f0f77987d9c8dd4a8360ead73f085d6f6ea2d103e2297992"
+  },
+  {
+    "id": "lib-image-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-image-plus",
+    "sha256": "d9db79d5722b6d1e490c7955e527c2f47627c5925265950f177d45f5c32b8062"
+  },
+  {
+    "id": "lib-gallery-thumbnails",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-gallery-thumbnails",
+    "sha256": "f857822917111cf9c9ff2ee4a11528b871a013f026d98cffb3711e1438199b1f"
+  },
+  {
+    "id": "lib-mic-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mic-off",
+    "sha256": "6f22dea292a9e1dae49e2e3805d5217b9b4576518d0d93a6ae25806a0b41ac7a"
+  },
+  {
+    "id": "lib-image-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-image-up",
+    "sha256": "9faf8d6dd5d7cec4bb9ee769f9237777978dff11307f25937d9d615718ac1366"
+  },
+  {
+    "id": "lib-image-upscale",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-image-upscale",
+    "sha256": "722ef38e1e2de2dfebf375b744989e4a58a15294fbca5a093089bfe91e2d7b31"
+  },
+  {
+    "id": "lib-images",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-images",
+    "sha256": "3d2b3e266e64153f702359419d6604ddab57bbe98cd6da55559a7159ca2b8610"
+  },
+  {
+    "id": "lib-mic",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mic",
+    "sha256": "37104102b9af740262e8accd1430d881f89cac3d27d06f71a5a1b32aff2d43fa"
+  },
+  {
+    "id": "lib-image-play",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-image-play",
+    "sha256": "8a27f6eb0feaf6ede4875fc4bf40bfdeccdef7539ef026f3b5e5a31e062199f3"
+  },
+  {
+    "id": "lib-music",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-music",
+    "sha256": "f909bdc9c54883aaaa44e434225f834c955220492742b50501e77685f70e5c9f"
+  },
+  {
+    "id": "lib-music-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-music-2",
+    "sha256": "748c0bf23e0ac6c9f341b087abefa2463c776a59702cf2961fcf318b3b3f00e0"
+  },
+  {
+    "id": "lib-paintbrush-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-paintbrush-2",
+    "sha256": "491cd1c7a8caa947c23cccf8c6a21aeec0445a9a2632d828e6a1c15e7c099724"
+  },
+  {
+    "id": "lib-music-4",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-music-4",
+    "sha256": "642a8e34f95cf68a46b1ddd0a0420954fa983add3c31a138463305bf22b81b25"
+  },
+  {
+    "id": "lib-palette",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-palette",
+    "sha256": "7da0f586ea31a9a3d6a3a06e15e59846dc959b2ede00a377f7bbc6b196a47874"
+  },
+  {
+    "id": "lib-mic-vocal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mic-vocal",
+    "sha256": "39865d2aa46f1eab17f35344bb778e8a2875ec50b450552c9027035f52c46dc4"
+  },
+  {
+    "id": "lib-projector",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-projector",
+    "sha256": "3f5f25749d1c83207601471f9ed4d3010d96cc6be96cc5ca2dd663064be7989d"
+  },
+  {
+    "id": "lib-picture-in-picture",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-picture-in-picture",
+    "sha256": "dcd8abb2921b0263c9f2ee8f74b8438b5e2a1fdc4ce81342ff9722a0fd10f1ab"
+  },
+  {
+    "id": "lib-rewind",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-rewind",
+    "sha256": "50ff7795489b0192cdf2541b8fd34b30195069b95e9043124e661059cd52610b"
+  },
+  {
+    "id": "lib-scissors",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-scissors",
+    "sha256": "2402efb37dda321034d9293c82136f793cbe5d3b6c69aacc04fd2eec648cdad9"
+  },
+  {
+    "id": "lib-play",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-play",
+    "sha256": "bcf8def1ba132c138842c8b43ccf0d6b5b1806b9047a707cd7ae235cecee278b"
+  },
+  {
+    "id": "lib-screen-share",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-screen-share",
+    "sha256": "fed77276158fc78cd3d010923272eb8c639cedc01b11ff54a7018413e0bdcd07"
+  },
+  {
+    "id": "lib-pause",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pause",
+    "sha256": "25970dce9eae966241a021a0db56f9de269d07fd7eb2514960b5abf2f3a15018"
+  },
+  {
+    "id": "lib-skip-forward",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-skip-forward",
+    "sha256": "8e7324a629c5d1598e03db9f75df5f569217b9449dff09ed88b54e93e728c0e7"
+  },
+  {
+    "id": "lib-skip-back",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-skip-back",
+    "sha256": "4304edfbdb06ed78b6f25f2bc672529ceb43027b7cce5e1cc0730b9b43386093"
+  },
+  {
+    "id": "lib-spotlight",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-spotlight",
+    "sha256": "9e6c03a331cbbc7648211e03f60c013b4bb4913cf95ffaf9596637ecfa1ff6f3"
+  },
+  {
+    "id": "minimize",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=minimize",
+    "sha256": "7af91a669df5e4ff2c873dfa1b7928bf2e737db853383c817e37fe53672737a9"
+  },
+  {
+    "id": "play-circle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=play-circle",
+    "sha256": "f40d041b6dac620f4df57a42b210d080307838beebe9b64321d4eae415288a03"
+  },
+  {
+    "id": "lib-wallpaper",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wallpaper",
+    "sha256": "4ca99d10d2cc8e463766b07c70615fbac9b9317955b8703c4580533f5fd3534c"
+  },
+  {
+    "id": "volume-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=volume-2",
+    "sha256": "624d3da981e7fcb0283366f15a81c7c148a1a0503d957089f4bea7c077e77161"
+  },
+  {
+    "id": "sliders-horizontal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=sliders-horizontal",
+    "sha256": "9fe7905d183dea35e87c054d6416f3a83e966aa5849e0159e3bf2f7652c266cc"
+  },
+  {
+    "id": "square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=square",
+    "sha256": "7324db4cfd0bb65f776b1e3fb763f91c20a52f140513fe839a6bed99fea34830"
+  },
+  {
+    "id": "volume-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=volume-x",
+    "sha256": "572ca74a9f2fe4530142c3ce5543edfb0e80de45827caab2fab03bb109bcbef5"
+  },
+  {
+    "id": "laptop",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=laptop",
+    "sha256": "7a1cd6de4a95dfff4e61d7b3a3853208c95b4ff02a7e47b1bad37b8bb801316f"
+  },
+  {
+    "id": "lib-battery",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-battery",
+    "sha256": "a21c88eca8c7106a540bbf7975e1e1bea719a1c034c0e96968e76704ec72e990"
+  },
+  {
+    "id": "lib-battery-charging",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-battery-charging",
+    "sha256": "32ea8e4d96e57d7facb03eb2fd47431381879959abffb3911957d412d25646ba"
+  },
+  {
+    "id": "lib-battery-full",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-battery-full",
+    "sha256": "55facfa12128702b10fc9142c335ab39bac84ea356f92b5ccccd21c1f8372c2e"
+  },
+  {
+    "id": "lib-spray-can",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-spray-can",
+    "sha256": "4d72d229cc07c3b1d7bca78ee7a1181cadd7a7cbf311d23451e776aa416497d7"
+  },
+  {
+    "id": "lib-bluetooth",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bluetooth",
+    "sha256": "e891bd375ba77478725fb4ab758e2318a762b77395aa1273d740d12415a6eb77"
+  },
+  {
+    "id": "lib-bluetooth-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bluetooth-off",
+    "sha256": "16f45ce8aeb4c20c9587106130ebda00584f682ad440c3c3771a20f4c0f5c56d"
+  },
+  {
+    "id": "lib-blocks",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-blocks",
+    "sha256": "9d14cc3c43d197bf02d5c7a967a175ddf87f46ad933a87dbb6f786548d0df224"
+  },
+  {
+    "id": "lib-braces",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-braces",
+    "sha256": "20818513d4ae5d33def0aa06da04602897ae9b7bd25478f07ea1cbeb57807c7d"
+  },
+  {
+    "id": "lib-bug",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bug",
+    "sha256": "c398b74fe1bc1d0371301bd9edb550f790ebd98202251ba3efefa2bf40f5d83c"
+  },
+  {
+    "id": "lib-brackets",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-brackets",
+    "sha256": "139e5ef8ce1e1cc2bbb9328e94679767394ba9c3e08a6777ecd77052aaafcb1b"
+  },
+  {
+    "id": "lib-battery-low",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-battery-low",
+    "sha256": "24c6802f539ca0fa8c62fee21d62f3a86bb0f030521bc0161bcc346399c64f2e"
+  },
+  {
+    "id": "lib-cloud",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cloud",
+    "sha256": "f4737ea885202c198a90f4430c0ea0f49a3f86ef00463a33e90bf12bd0101e98"
+  },
+  {
+    "id": "lib-card-sim",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-card-sim",
+    "sha256": "4b0e659ffc4a3ab2e7bf12a553d301abf5bdc3c8848c6554582a56a73cecf77a"
+  },
+  {
+    "id": "lib-code-xml",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-code-xml",
+    "sha256": "a6137e95fccd32d6566fea1e8859231e20deffa80bceeed7f5f0edb635a9cdbc"
+  },
+  {
+    "id": "lib-container",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-container",
+    "sha256": "7e784c867b3a023dc31ce35f55f8c7c4161a4a1b6a9d52cdd62b67a9a9528120"
+  },
+  {
+    "id": "lib-ethernet-port",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ethernet-port",
+    "sha256": "7ee56dc811220b797cc76ade62030ca66a7f04ac510bc67f1f121687307b615b"
+  },
+  {
+    "id": "lib-cable",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cable",
+    "sha256": "f9afdaaf3cd96463138269a1d916e2c6f25499a4385ef5294bd871bff31c4679"
+  },
+  {
+    "id": "lib-git-branch-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-branch-plus",
+    "sha256": "04a92bd96e11f0facf96469b5fd08fad479f454cfeb620309b7c15a62089288c"
+  },
+  {
+    "id": "lib-git-branch-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-branch-minus",
+    "sha256": "0ece1420a83af35a3a64439dcf203890b81336b3aaf3c86b94c6299f8bc32f28"
+  },
+  {
+    "id": "lib-git-commit-horizontal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-commit-horizontal",
+    "sha256": "3d1d567d91f4ac6e072edf52ba2644ed1a6c544d1d93d42b6e47f0fb1259cda7"
+  },
+  {
+    "id": "lib-code-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-code-square",
+    "sha256": "1751ea1fb07ab5b11ef60864e252470594071e79faf357ae4c19e0d8a597de18"
+  },
+  {
+    "id": "lib-git-compare",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-compare",
+    "sha256": "36775be6dbe9287a93d84cde9bb4245efa41398715ce4bb87d09258031366b7b"
+  },
+  {
+    "id": "lib-git-fork",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-fork",
+    "sha256": "caee3a891e2403484242932a592414474d583ea5ee46fe7107eadb1c3cd8f9f4"
+  },
+  {
+    "id": "lib-git-merge-conflict",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-merge-conflict",
+    "sha256": "23b3a4108948153d30603f1a9fc8633fd8b60d9cfce7699aa3ad81aaf02441f0"
+  },
+  {
+    "id": "lib-git-merge",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-merge",
+    "sha256": "20b3fd0708827ff2ec6506e07b4447e0178e066f4da4843bb5ec12c28303e197"
+  },
+  {
+    "id": "lib-git-pull-request",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-pull-request",
+    "sha256": "a15b8a816f57ceba637b348a0577ebae51ea322f1b8a79c30e40c5b1684e179c"
+  },
+  {
+    "id": "lib-git-pull-request-closed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-pull-request-closed",
+    "sha256": "75d59c3e3f2ad5bd4a33b1ae69f95bf2758e5c285b7799fd61134c618272477b"
+  },
+  {
+    "id": "lib-hdmi-port",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hdmi-port",
+    "sha256": "2ebd713479922fd5935b9a6407c83a6132bbfe519256124431f137d035ac646b"
+  },
+  {
+    "id": "lib-git-graph",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-graph",
+    "sha256": "6f3578c0dbaf0b431b90abe1d2dabb3bb65a87902761b4b55481cbbdcd725691"
+  },
+  {
+    "id": "lib-computer",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-computer",
+    "sha256": "2669770fd232386ab7a5a4313a391a203f72728756c0ca80ba41a8f01e401048"
+  },
+  {
+    "id": "lib-git-pull-request-arrow",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-pull-request-arrow",
+    "sha256": "b71f34765fd81d2cd84adb47681fd2a3f9c30e77812a307a03396e805c882dc0"
+  },
+  {
+    "id": "lib-hard-drive-download",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hard-drive-download",
+    "sha256": "2608d0624747986036e9ec7fc2f6144a907f60084705050dff6177808e8a35a3"
+  },
+  {
+    "id": "lib-keyboard",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-keyboard",
+    "sha256": "b6fe89282fbe316bbc0f42d269a85581093050c42d9d61fd0a53fd1d251b8bed"
+  },
+  {
+    "id": "lib-hexagon",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hexagon",
+    "sha256": "7c9e690e9c967b8592929a6bbb630f6286be2e22d911c11a642b9436872eceaa"
+  },
+  {
+    "id": "lib-memory-stick",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-memory-stick",
+    "sha256": "f38a666573db6ad092ead0487eadefba675ba4e1abd400c1a7ef55fa520fb611"
+  },
+  {
+    "id": "lib-git-pull-request-draft",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-git-pull-request-draft",
+    "sha256": "b709822ce7934151b6361a292364c95a9e107549b77f8014d04b7f81bcbd3422"
+  },
+  {
+    "id": "lib-mouse",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mouse",
+    "sha256": "dd65bc21347f7ab073d0b0bfe068a019b4f0345bee70c7e82b8105b305a9db57"
+  },
+  {
+    "id": "lib-monitor-cog",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-monitor-cog",
+    "sha256": "b5a43d08cf9843160ad2ddbed2eb6da469dba3109f145635cf242e0069ea811b"
+  },
+  {
+    "id": "lib-power",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-power",
+    "sha256": "3ccfc624cbaa6e5a1b8a8aac90037c3d3267051ef8642df66e390ef8e3839574"
+  },
+  {
+    "id": "lib-nfc",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-nfc",
+    "sha256": "6f191c5bf4d32eadfc88ff95bbcc5460ed26fb990d521716be5845c40588ffb0"
+  },
+  {
+    "id": "lib-printer",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-printer",
+    "sha256": "dde666ca94a3a9dd5e0c44914c1ef5a65077da13e5d7b3ba4a866344b6e8f9b8"
+  },
+  {
+    "id": "lib-router",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-router",
+    "sha256": "10d662753339dbbc3c8627f832361398d21f4184cadfb352bc3e7a7e652ddd18"
+  },
+  {
+    "id": "lib-plug",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-plug",
+    "sha256": "45728364484f0100a883973f77da746ba51037d49b3748d4167a7ce10c00c654"
+  },
+  {
+    "id": "lib-server-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-server-off",
+    "sha256": "1875d9b2e7b239ea5f87425e52d6df18373c2dec03dd9e3e55e66c81dace1663"
+  },
+  {
+    "id": "lib-server-cog",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-server-cog",
+    "sha256": "7dfcf665dbb67fceed8f2e4baa001a5d995ff44d8c856744b3386ac0a8d243d5"
+  },
+  {
+    "id": "lib-server",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-server",
+    "sha256": "069a477c52a1a0ec76356529385bff31b2b2c466165bd08f99eeec46fc1cbeb3"
+  },
+  {
+    "id": "lib-shield",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shield",
+    "sha256": "8ebbf27fd2b24adc5df8732dc5450a29c5a2bb980325d956db4c1313e577546d"
+  },
+  {
+    "id": "lib-signal-high",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-signal-high",
+    "sha256": "b6f1d014c8a15a34a692893678f4ec9c538b81c9754030a2e3b07edddb91e943"
+  },
+  {
+    "id": "lib-pc-case",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pc-case",
+    "sha256": "7e93643b5a7c53aca61be1241548bf0ecc875643f917867a1c684cab78ecb70f"
+  },
+  {
+    "id": "lib-signal-low",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-signal-low",
+    "sha256": "094fea1056dfba0322080deb8104d503e7caaffb2c42dd0efcd3649ccb4024b0"
+  },
+  {
+    "id": "lib-signal-zero",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-signal-zero",
+    "sha256": "c32d3923c8324060decf5e132898282c57cf2f2aec7f1bd08d4069f49faf68a5"
+  },
+  {
+    "id": "lib-square-terminal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-square-terminal",
+    "sha256": "c264cfe5e314045268e2058458c661149d92c7a612e6be2994b815630ad2153e"
+  },
+  {
+    "id": "lib-smartphone-charging",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-smartphone-charging",
+    "sha256": "66c70fd7b37a2ffddb96f26ab10ac2a4d4dac07b248eac101ed47cbd65a40b7d"
+  },
+  {
+    "id": "lib-terminal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-terminal",
+    "sha256": "d2326c2cfa5de08802b9b752f250dea9e340799e453fec9d644e7372adf377e6"
+  },
+  {
+    "id": "lib-touchpad",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-touchpad",
+    "sha256": "6dcf3e06dc15c7ba45da07b0a9d42887575d816fab79b2d5d4dfe94c68af2150"
+  },
+  {
+    "id": "lib-usb-c-port",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-usb-c-port",
+    "sha256": "eeea9d3300e389e78e8333ce777fb3a14fdf55416a8e6a13be3dd85318579353"
+  },
+  {
+    "id": "lib-wifi-high",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wifi-high",
+    "sha256": "06774cdc24cd2ac1aa35781c8bc53970626886c8cf69bf33602c8e7ac142971f"
+  },
+  {
+    "id": "lib-wifi",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wifi",
+    "sha256": "9f36902090df03e6bf3026e690d2d022b42a7c9a30de4c76784789dcfec06d28"
+  },
+  {
+    "id": "lib-server-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-server-plus",
+    "sha256": "78fa3cbe5599231c5ba9d19e9fff6a8df4b6992f5b6788d85613ce5799482d27"
+  },
+  {
+    "id": "lib-webhook",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-webhook",
+    "sha256": "be7a2e2aba6339cd8b6165b4f483a855542d65389ba9fc581e38d2dc5a39f9b5"
+  },
+  {
+    "id": "lib-wifi-low",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wifi-low",
+    "sha256": "65471df114a9740f10c1aec20a1478fbbfd3f1f5c0ce1581c6ac29f909be8be3"
+  },
+  {
+    "id": "monitor",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=monitor",
+    "sha256": "b6117de24c7d6fc68d974f5c160ea3c25825e9ebfe31af525eaf73804a80dd47"
+  },
+  {
+    "id": "smartphone",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=smartphone",
+    "sha256": "300ce94fcd3be464b95d07f6d6e3d981aaef142572252826a7116552f71afd24"
+  },
+  {
+    "id": "tablet",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=tablet",
+    "sha256": "c3d99f0478382c154cd1994672efa8260f37b2c2702be00c90006bc5b36a52aa"
+  },
+  {
+    "id": "lib-alarm-clock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-alarm-clock",
+    "sha256": "0610c32405d8fcd52a0ccd25560c36cb07e5bb088f132f9f11e0a2e9e1b9bc7b"
+  },
+  {
+    "id": "lib-alarm-clock-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-alarm-clock-check",
+    "sha256": "c6dfb4730427341be3245bd2ebe7a7dc45fa14a7e5defd9b7c89a95de2f7031c"
+  },
+  {
+    "id": "clock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=clock",
+    "sha256": "7a72d476fda9e04209106a8a6fe152fb657024e7ae2fd2b13df08c389ac9139f"
+  },
+  {
+    "id": "history",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=history",
+    "sha256": "9c229575e2f93e119d898541c2274a043b0b5ecc4f812715c0072b30167ac806"
+  },
+  {
+    "id": "lib-alarm-clock-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-alarm-clock-plus",
+    "sha256": "d21eb73d632bda3b03e099b49e0fa94a020190057b7f9fe5334bb739ca1dc408"
+  },
+  {
+    "id": "lib-calendar-check-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-check-2",
+    "sha256": "dd825bccc4dbf2156e3a5e29fd12d78fb5f6c22a19ca9415a5209bd24b51cb9f"
+  },
+  {
+    "id": "lib-calendar-cog",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-cog",
+    "sha256": "1f23cc8c54d621d3dfb9e5284c8f93a8d72461089a1db3058ef7c7b2375fe1d4"
+  },
+  {
+    "id": "lib-calendar-clock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-clock",
+    "sha256": "bc79da26ac5305721b15f5abc9f8fb3960d20d762554373274894fcb5f87b723"
+  },
+  {
+    "id": "lib-calendar-range",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-range",
+    "sha256": "124faa7f67a0f720c61358bd3f015d69846beedd68d2a5ade73a73cce44e1bc5"
+  },
+  {
+    "id": "lib-calendar-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-minus",
+    "sha256": "f5f8f01f469a97a0b9630c89f3136fd80c1654d4071acff1006b9371f30f2c7d"
+  },
+  {
+    "id": "lib-calendar-heart",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-heart",
+    "sha256": "4cfb585e7e454584b0a2925d68c4bc7d547a79d3140de9365a69e1b9160a2785"
+  },
+  {
+    "id": "lib-calendar-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-off",
+    "sha256": "ed449edb3f0558677a16fd3a11274ba6905eb3463c59ccdd3091650c2167d812"
+  },
+  {
+    "id": "lib-calendar-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-plus",
+    "sha256": "b4cb834dd491d54a8a0624984ba4d6733482e1569182a13785e80e94dc1ee78a"
+  },
+  {
+    "id": "lib-calendar-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-search",
+    "sha256": "1ee31256c6a0be6d15ab6b44b91c33d3f76e0f92167be9539bfce205178391a7"
+  },
+  {
+    "id": "lib-calendar-sync",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-sync",
+    "sha256": "46999796115ee05118f629b4b37b4d55602660de2bcd7535e1fdcf1a28f1fbcc"
+  },
+  {
+    "id": "lib-calendar-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-x",
+    "sha256": "e78eaac4397d6c0336396a00871645e5775e3bd4398462934814d76e43d8b309"
+  },
+  {
+    "id": "lib-calendar-x-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-x-2",
+    "sha256": "dcab4b6d8ca327480393e9a71fbb077d7c04ac96565411c46d81a78f61f42fc5"
+  },
+  {
+    "id": "lib-clock-alert",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clock-alert",
+    "sha256": "4801d75b781794bae1c03c188a4d564fce36368a7ac6095eea5eae10ccb348e5"
+  },
+  {
+    "id": "lib-calendars",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendars",
+    "sha256": "10526a4bf12a8892aa02cad423ea04e73a9ab4e96ce8f856c322fafe87de5a96"
+  },
+  {
+    "id": "lib-check-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-check-check",
+    "sha256": "604c8d4a7fc727b2df3d01f707fd5cb0a84d84a99ff7fdb812d4a0ffece11315"
+  },
+  {
+    "id": "lib-clock-3",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clock-3",
+    "sha256": "5f17a4c973de09dcbee616e78a2a9df3209ae516c96a18ecce53267261ad8a72"
+  },
+  {
+    "id": "lib-clock-arrow-up",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clock-arrow-up",
+    "sha256": "65e83426985d44ffa25804d8ba962ca12a1f5ff63f797f40079a6d5b16596497"
+  },
+  {
+    "id": "lib-clock-arrow-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clock-arrow-down",
+    "sha256": "3e84d9be4e69c49c825e2680a7b8bc5506945b2c247a388ff2933f73d49a33ad"
+  },
+  {
+    "id": "lib-clock-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clock-check",
+    "sha256": "e8dc1c8fc370aca764e0091c1d4614058280060a3a2a54ed6cab040ad834d707"
+  },
+  {
+    "id": "lib-flag",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-flag",
+    "sha256": "cd5b48fcac21d34f480692f4a38c742b0924ca9022aa7bc21405dfba53ec15dd"
+  },
+  {
+    "id": "lib-clock-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clock-plus",
+    "sha256": "49c0cc97c885551fa864642ed185ae404f948e4635309a0d227c12a8ecbed570"
+  },
+  {
+    "id": "lib-list-todo",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-list-todo",
+    "sha256": "d113f0167512b1b9e8339d5f4447b1cd0e8d10b5f2ee84c920b0b8408ec78fe6"
+  },
+  {
+    "id": "lib-hourglass",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hourglass",
+    "sha256": "8a6de49ea83cbd269f0e8a2d8cfb23865c9aafdfb121a781b909e9a4f365735b"
+  },
+  {
+    "id": "lib-list-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-list-check",
+    "sha256": "9231b79f267b161daabd503247cfeba430ef058e4c0921de66a6624fd6996cf5"
+  },
+  {
+    "id": "lib-goal",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-goal",
+    "sha256": "9d1ad443d99f095eb5308fd648673c309380139b6008e3adfe48ac0d07f8ad62"
+  },
+  {
+    "id": "lib-repeat",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-repeat",
+    "sha256": "53ba09ac1344c1866833a5721c49dd73f51c0a5d779f3f24b7443ee175fdea91"
+  },
+  {
+    "id": "lib-list-checks",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-list-checks",
+    "sha256": "b50f447f3e502751a744b55bd87ea11bbfc64d00f20e02834ceba09532515889"
+  },
+  {
+    "id": "lib-list-tree",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-list-tree",
+    "sha256": "916423e27d3073c5f57fe29cc82a537c7b9768a300e6f657658c5a8f029faf90"
+  },
+  {
+    "id": "lib-timer",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-timer",
+    "sha256": "df16a4ff7b3e3d8f663b42cfdb94b5f48b4fda491832fd0810a2dfb1c585071a"
+  },
+  {
+    "id": "lib-bike",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bike",
+    "sha256": "4515c7aaed26bbc637d9d448a91356516fb3495242e81f10d1752f477ff58fb4"
+  },
+  {
+    "id": "lib-car-front",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-car-front",
+    "sha256": "b54f9bab73a13af0329cb22bfe57b7b1ee2de636bdb18d910155ccfcafab7447"
+  },
+  {
+    "id": "lib-drone",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-drone",
+    "sha256": "ff87d09c14f98dd9c9a78499906cae915745a76a4be50ea843bbb520c313cc86"
+  },
+  {
+    "id": "lib-bus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bus",
+    "sha256": "500279790a73300ae4a1e10903faabde53fc79898c5ad00376f407cb3688462d"
+  },
+  {
+    "id": "lib-bus-front",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bus-front",
+    "sha256": "f6542296fac49e9490f9f7b7db5a84807198eec622ae3c9512133820c2aedc83"
+  },
+  {
+    "id": "lib-car",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-car",
+    "sha256": "a79592e1e15a4f7c691eaeeb3220326c9145e6deb1befad16423aad757a3e940"
+  },
+  {
+    "id": "lib-earth",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-earth",
+    "sha256": "8839830794137573548bcf3ce226b55f2f63854a88f4227737376700e9e44377"
+  },
+  {
+    "id": "lib-car-taxi-front",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-car-taxi-front",
+    "sha256": "358e8253040964408fb8e5abf5c0c4f9087634ce9a4a986c4869ba081696c18f"
+  },
+  {
+    "id": "lib-forklift",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-forklift",
+    "sha256": "47ad7e1c5e11e1afd51558ae9039c5d02338e60bcd6e39f67e2b8f4df1ea08d9"
+  },
+  {
+    "id": "lib-fuel",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-fuel",
+    "sha256": "2dee65e1cc8a4f7b2d36ad7a8c74132ae25e2493e3b672958161d7b44d3f6429"
+  },
+  {
+    "id": "lib-hot-air-balloon",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hot-air-balloon",
+    "sha256": "99fed7c312ecf6a112055852879413752ae2b9717addff664a909b51b80dc349"
+  },
+  {
+    "id": "lib-globe",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-globe",
+    "sha256": "78047bc1ef47145397b1387960002703e6228a7fe9d2e9cd39b59d4408b0aa66"
+  },
+  {
+    "id": "lib-locate-fixed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-locate-fixed",
+    "sha256": "e58927a7e7f804f9160162669fd2e3c8b0f8b0f1b2acefe92ded93e6c0e3f068"
+  },
+  {
+    "id": "lib-helicopter",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-helicopter",
+    "sha256": "49fa0769ece7173fd4d4475cf601a0f560fb509551501d2ede1093bdb0ff3c05"
+  },
+  {
+    "id": "lib-luggage",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-luggage",
+    "sha256": "f0635033436948662f024158b1142f567e485e83990227c61c308534c0f3d46d"
+  },
+  {
+    "id": "lib-map",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map",
+    "sha256": "7aff100980edf18996a85c6d4fe5d7e46ae19db2a10f1943ce4573f7d73f4cd9"
+  },
+  {
+    "id": "lib-map-pin-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-pin-minus",
+    "sha256": "322e42ef4bd6c7d0c77e9a7b3755345320ed86ce6d1da3069571a4ca36fa38a6"
+  },
+  {
+    "id": "lib-map-pin-pen",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-pin-pen",
+    "sha256": "7edc79b9c10d817a723b56dbdd699fb116b4ae3d49fcff5e441b9a8b3da4a3ab"
+  },
+  {
+    "id": "lib-map-pin-search",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-pin-search",
+    "sha256": "929867be32c73baed75bc0ffb5f64088c86014293df869510dae303bee136e68"
+  },
+  {
+    "id": "lib-map-pin-house",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-pin-house",
+    "sha256": "f0cc515e2be75e2665a96494a6747ec895730d961e864d8d175bdac967180981"
+  },
+  {
+    "id": "lib-map-pin-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-pin-check",
+    "sha256": "fbf4cb87af4a4a91f158f6e4243e3d4211fed5ec9f8d54593b624d5da5fea066"
+  },
+  {
+    "id": "lib-map-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-plus",
+    "sha256": "6266caeb5e05ff621fea857f6493570208a85014473b8513c46a1b42b2860371"
+  },
+  {
+    "id": "lib-motorbike",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-motorbike",
+    "sha256": "4972520fe431fa2f000eb7e4526a6cf7e3cab658a10bc9329320ae8f6af95a42"
+  },
+  {
+    "id": "lib-navigation",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-navigation",
+    "sha256": "ac7a9aeb46d324be629a9e1389389e147c8247455c482cabc443265a4c19354a"
+  },
+  {
+    "id": "lib-navigation-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-navigation-2",
+    "sha256": "4fb440dd0250c3f5d2a17665b62613603d58c3aa926dccfe9f67d212c0b931db"
+  },
+  {
+    "id": "lib-parking-square",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-parking-square",
+    "sha256": "3a4a04422e9621737a27eab586bdd685b7e14cc22e866c9dd0214106818e3df7"
+  },
+  {
+    "id": "lib-parking-circle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-parking-circle",
+    "sha256": "fb98fb2072646434d8e497ed2f30a24474dbace88c82dea1e462bb2925886e7c"
+  },
+  {
+    "id": "lib-plane",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-plane",
+    "sha256": "0399505233e72bafe807d87554781e86b5b6b8cf0b743df0adc43b3a3f51496b"
+  },
+  {
+    "id": "lib-road",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-road",
+    "sha256": "b4f9182f84eb1b7b34867cbeb022cf0c4d7c7a1a5bab1fe81b41cd93a72abda9"
+  },
+  {
+    "id": "lib-map-minus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-minus",
+    "sha256": "548dfae4ac0a63ffcf115bc3e3475d6f56f230069fc84a5d835a09b48b1403fe"
+  },
+  {
+    "id": "lib-route",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-route",
+    "sha256": "ab070dd38c64f7938d6dda29994a15b276f21766f8327c6313e070604c912642"
+  },
+  {
+    "id": "lib-map-pin-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-map-pin-plus",
+    "sha256": "166443d89ec75d0660176ddafd01f480b09b9784e2c0e27d38b5aecb89828cb6"
+  },
+  {
+    "id": "lib-rocket",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-rocket",
+    "sha256": "1315164761b93553aa85c9a81053b2f829193031cae8a097c8801f3ea41e4128"
+  },
+  {
+    "id": "lib-train-front",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-train-front",
+    "sha256": "cbd08fc3bdd506527d502857cb9a013f76855bc98516f8975d098b0995950e88"
+  },
+  {
+    "id": "lib-plane-takeoff",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-plane-takeoff",
+    "sha256": "4b833d6f41eca1254acf0ecf3aace27f3f24f9c4170e897226a8ded72e226faa"
+  },
+  {
+    "id": "lib-ship",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ship",
+    "sha256": "bd79f0c34918c1ce7ca5a7941307a4e46ed331d4e9c32c3899b23dfbb38fa0fb"
+  },
+  {
+    "id": "lib-train-track",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-train-track",
+    "sha256": "4025736897e591e5ed6e50a21f322a9c23e660999c2eaf2142051006f42754fa"
+  },
+  {
+    "id": "lib-tree-palm",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-tree-palm",
+    "sha256": "94a21c0fa849964e1ddb2fa107866898a12567c97f84f4206e9f8dfdc3899c08"
+  },
+  {
+    "id": "lib-apple",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-apple",
+    "sha256": "a4d3ac1a50373dabf6e3dc25aa39dfee504453e3d4ed08680e26110e8b4a0dc1"
+  },
+  {
+    "id": "lib-ambulance",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ambulance",
+    "sha256": "85fbee2203af2aa9c1696b131384d03bb9d9678e03df4807c645b0364aef9ede"
+  },
+  {
+    "id": "map-pin",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=map-pin",
+    "sha256": "9fdc0e2c434b0a1bbc89b905a565db5ff5296e5972744ea329917453ab8671dc"
+  },
+  {
+    "id": "lib-backpack",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-backpack",
+    "sha256": "ed55e5d52455567e528e8317823cff3b81e1676721e3ef084cf7e339590d5670"
+  },
+  {
+    "id": "lib-air-vent",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-air-vent",
+    "sha256": "317ca53957b70995487c9a4119514ab59940b4b864c95a09fdf6ef167cf14843"
+  },
+  {
+    "id": "lib-bath",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bath",
+    "sha256": "ccac29dd439eadae455268d8b3d768bcfcc6288c16a71d7364225d62c1587f48"
+  },
+  {
+    "id": "lib-armchair",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-armchair",
+    "sha256": "a1ca3b7ab4e3859e12eb6ee598dd924f544755e6b2aa21534ac640054f1b35bc"
+  },
+  {
+    "id": "lib-bed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bed",
+    "sha256": "20e1c62212cd8dc575e62a28dea35fe86fe41dd068613d27e1982f72219af92f"
+  },
+  {
+    "id": "lib-bandage",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bandage",
+    "sha256": "fe9d5582e85bb6bbf697f2c9d5823b2ab067f04e53495e7cf26a9c05e7332c4e"
+  },
+  {
+    "id": "lib-bed-double",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bed-double",
+    "sha256": "0044dd348d6a4a0919de18e490dfd445e2ed83fce7ffb6c2068265d35b9cbb95"
+  },
+  {
+    "id": "lib-bird",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bird",
+    "sha256": "6869d2c4d1c12ac68e41782b4d6e7be2ca0efe606e0b520d1a2e601ee0d09b77"
+  },
+  {
+    "id": "lib-cake",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cake",
+    "sha256": "3796270e86ce43e4e05e1408b0fa20557c73cb2f8339be886fe7cf6072069ca2"
+  },
+  {
+    "id": "lib-bone-fracture",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bone-fracture",
+    "sha256": "12939632a0d44210bf13aafa5bdf6de0c8ab7b6dad14e00bb681430abf18262c"
+  },
+  {
+    "id": "lib-biohazard",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-biohazard",
+    "sha256": "88a83798aed0189015fb3d5e41e384c8420c7112768b54d4b5367156cbc8b4ba"
+  },
+  {
+    "id": "lib-book-open-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-book-open-check",
+    "sha256": "69269d6d04d55600c61d284a12ab9dccf9f14873afb4fa26dff70b10200e8218"
+  },
+  {
+    "id": "lib-cake-slice",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cake-slice",
+    "sha256": "d92eb88c001a8aa669aed7411850e63f58f733c2f262ec0879682660e07ea144"
+  },
+  {
+    "id": "lib-cat",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cat",
+    "sha256": "6aab6e2ce76e81bdf2da4baafae0b5302f251c56d32ca0d5ed48783fa7c5c48f"
+  },
+  {
+    "id": "lib-calendar-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-calendar-check",
+    "sha256": "c1de924efcbf4072646bab80340eb10646fd96246bc314225fd0d8cf84e51c09"
+  },
+  {
+    "id": "lib-clipboard-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clipboard-check",
+    "sha256": "07214558f191aa0b46d072076fde1d9b1b420a3801e388be2f20b9f51552b0a6"
+  },
+  {
+    "id": "lib-chef-hat",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-chef-hat",
+    "sha256": "77f67d4eceede314e39ca4970007a1f25520095b653941b668ab1b192e66ad79"
+  },
+  {
+    "id": "lib-cherry",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cherry",
+    "sha256": "690b5052b5c1dfa8aa18646a2a5255d4bf83795a5a70e705b1db5eccab7e83ad"
+  },
+  {
+    "id": "lib-cloud-rain",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cloud-rain",
+    "sha256": "98a89d99b276a2336cdd682d063b674fe46f730adbdb51efad2f8fcb18ce9157"
+  },
+  {
+    "id": "lib-cloud-lightning",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cloud-lightning",
+    "sha256": "6c95b9ce174680cd1b403c3084b9fe4129ef95833e75657dd5a402d7bebe76b2"
+  },
+  {
+    "id": "lib-cloudy",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cloudy",
+    "sha256": "b25e8be4b6c16faddc6695b34c395f3e35495bd58d0efe83e5303882be2a39b0"
+  },
+  {
+    "id": "lib-cloud-snow",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cloud-snow",
+    "sha256": "b0fbf4777d731c00dd1f2fcb050bcb5674e3c78b78886010307a29ec2fd430ab"
+  },
+  {
+    "id": "lib-coffee",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-coffee",
+    "sha256": "757b8ea2d99c12f5dc5e4d5a5272f365fb58f3cdf4c377750c6e957c2c024bac"
+  },
+  {
+    "id": "lib-cloud-sun",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cloud-sun",
+    "sha256": "c9b29843600c4f5518a4b048e3900c1c772ebc9b10960d318b5fe1ce75f1c3d0"
+  },
+  {
+    "id": "lib-cookie",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cookie",
+    "sha256": "ba33d7ca7b566dccc7560b1e653be467f504c444475c5399646d54881e4f9116"
+  },
+  {
+    "id": "lib-clover",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-clover",
+    "sha256": "63fe53469d5f53e0cc0dc5645d33988d758883258a34770cb927684c3cea7c19"
+  },
+  {
+    "id": "lib-croissant",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-croissant",
+    "sha256": "2b34934fd0b77dc78b75e94a1655f2bba357b807f4532cf1519dbf76a4f4da05"
+  },
+  {
+    "id": "lib-cross",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cross",
+    "sha256": "0063c1fa3ec5cda92949b359b879c731f62c7a0cb210c00953816eec9772ad0d"
+  },
+  {
+    "id": "lib-dog",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-dog",
+    "sha256": "680429112fac0402f1b61966b26410b47408b35a0f8d738664110976fc90f28d"
+  },
+  {
+    "id": "lib-cupcake",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cupcake",
+    "sha256": "b2f943939c94a9305e0cbae2bcbf6e3427a3470f42fe9ebf58e181cf8d9ef34d"
+  },
+  {
+    "id": "lib-door-open",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-door-open",
+    "sha256": "6df79e6ce60cf7c474f7bf6f6779155d2759ff07aa259ed584618fedd504bb45"
+  },
+  {
+    "id": "lib-droplet-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-droplet-off",
+    "sha256": "48bdaec56ad9aa6a5e1217ea612e4c856086b0dbb60a853967e25b049ce8d899"
+  },
+  {
+    "id": "lib-cooking-pot",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-cooking-pot",
+    "sha256": "6834f5b5dabdb979483d19e4920371a8ff5cf18519411d67808c9cc41422d8e2"
+  },
+  {
+    "id": "lib-ear",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ear",
+    "sha256": "bf1a967a81e960870bdaddba635e3f2597f1557bcbe93442011ef2bd80662fe9"
+  },
+  {
+    "id": "lib-door-closed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-door-closed",
+    "sha256": "b356f2791bd142f50a5a9286c130a63f3aeb906c9e98814c2ca76d1f5f2d1359"
+  },
+  {
+    "id": "lib-droplets",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-droplets",
+    "sha256": "33a89b9679498a5f5be352287a3a5537300037e14c2086e61b4c13a6d6feb213"
+  },
+  {
+    "id": "lib-droplet",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-droplet",
+    "sha256": "cbee3a7ceeafb8933d617e324b0dd758dbed1626c388d427fc57265f90016429"
+  },
+  {
+    "id": "lib-eclipse",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-eclipse",
+    "sha256": "896b10a9ad38c36b13dd9f4314374b6b18ab2d28814b315aa5d3901d47fcc222"
+  },
+  {
+    "id": "lib-egg",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-egg",
+    "sha256": "e5c68c1627fa7567339de8199c231edb3fc3de1d49b97231adfef0870175f216"
+  },
+  {
+    "id": "lib-fish",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-fish",
+    "sha256": "07b16a9398bd77fca51598e28e10b39db269682870238d157a994ea26a97922a"
+  },
+  {
+    "id": "lib-flower-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-flower-2",
+    "sha256": "9f314e7ae673ac24178e6157aca19d57c57bc02193861784fd317e42b4cb080f"
+  },
+  {
+    "id": "lib-eye-dashed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-eye-dashed",
+    "sha256": "651d9d986083c09830a8d5544b95ea0c7478247f72c2ecdd54b952af89ddd551"
+  },
+  {
+    "id": "lib-fan",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-fan",
+    "sha256": "d0fead7378de6b7b5600e4368945b9b6c51a25deaa9172bb73f282cfda55b187"
+  },
+  {
+    "id": "lib-glass-water",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-glass-water",
+    "sha256": "5a0c406c444e254e8cb5832fd6eba60113634c03c1098f95296d9253c7396228"
+  },
+  {
+    "id": "lib-germ-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-germ-off",
+    "sha256": "e6388c40611fc3443a41620a387b310226f6bd3285b5efa93a97dbba89223da9"
+  },
+  {
+    "id": "lib-hammer",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hammer",
+    "sha256": "8a252cf82d3e037bec3a8ced2f89e749a8937008963d2ae4a508e1c69b5160fa"
+  },
+  {
+    "id": "lib-haze",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-haze",
+    "sha256": "20687c9fc6e89c48caee8a3df6e8d3e4ce86070a172a932d6f36781cc6f85301"
+  },
+  {
+    "id": "lib-germ",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-germ",
+    "sha256": "59e734e54309aa5c3f7c156981299e9cf6e54433b8dc6253d1e4bb80bc955623"
+  },
+  {
+    "id": "lib-eye-closed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-eye-closed",
+    "sha256": "afb28174f1734e4c79ecedbe80e695dfd95c67edf5faebf68ba56f5095d8472c"
+  },
+  {
+    "id": "lib-glasses",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-glasses",
+    "sha256": "1fe39de6439adde386146189891e1dc6c2cef5984e2f5d7363471a4ba73ae7b3"
+  },
+  {
+    "id": "lib-hamburger",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hamburger",
+    "sha256": "b1f581eb75386222fa63657428bc3898230f84bc017df06394e5723d67bbbb03"
+  },
+  {
+    "id": "lib-heater",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-heater",
+    "sha256": "a035bb2cadb86205b224c7bb170e8b40febfcbd8acb081fd5abd6828d5193537"
+  },
+  {
+    "id": "lib-hotel",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hotel",
+    "sha256": "719ba57086d63a583b6ec9986455e7ab24a090a7d36d976b74f7b190a1933226"
+  },
+  {
+    "id": "lib-iv-bag",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-iv-bag",
+    "sha256": "437ac4bd306cc46bbdad950cead10b153807238f70ad1b40b29bb41ca5c7fe02"
+  },
+  {
+    "id": "lib-heart-pulse",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-heart-pulse",
+    "sha256": "ac09ddc71ab5444a0a3da00c6f6ba024be23e929db71a202e323ee119772c092"
+  },
+  {
+    "id": "lib-house-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-house-plus",
+    "sha256": "98c2e6b9bd64af3f4468fb3c28cbb808df53466ecaff9cbd9ba14f36cc0e3066"
+  },
+  {
+    "id": "lib-ice-cream-cone",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ice-cream-cone",
+    "sha256": "e9d08d2d51d544c07965ed35a3feeab3d7fb2676dcaa487cfa9e15e984474897"
+  },
+  {
+    "id": "lib-leafy-green",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-leafy-green",
+    "sha256": "be27b00db50de9a6cc83b6653a2f09bbec3fa3e8ba6aeab78502a1173f999931"
+  },
+  {
+    "id": "lib-martini",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-martini",
+    "sha256": "21e3dcafe809688c3441c2111060a2097db10c0e5ce8d2c4cbdf4c6c9910dc14"
+  },
+  {
+    "id": "lib-microscope",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-microscope",
+    "sha256": "35dc4a19720948cdcdc54e233c906c3128664da59bd8e205d59895c50a7fcec3"
+  },
+  {
+    "id": "lib-milk",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-milk",
+    "sha256": "f949887395e4c5fe0c5c742dfff68b5320fdd9920513a94fa3cd17ae1feedaa8"
+  },
+  {
+    "id": "lib-hospital",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-hospital",
+    "sha256": "3f7c9131736b916c72a2377d1663e2a290794681b06c3819701ae956a35c7b69"
+  },
+  {
+    "id": "lib-magnet",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-magnet",
+    "sha256": "9e452a64310ac2672c3ff3cbada9d3c094f0514037fccef5bcd302b9573a3427"
+  },
+  {
+    "id": "lib-moon-star",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-moon-star",
+    "sha256": "92d8e2d6f97ce4fdd61d6fafebbb17cf9e5c0ea33e13587b6350018c583a6263"
+  },
+  {
+    "id": "lib-perfume-bottle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-perfume-bottle",
+    "sha256": "4baf97ced132edd9455bbe170b561759266d1821c36c9692c5c63256760c8eb6"
+  },
+  {
+    "id": "lib-paw-print",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-paw-print",
+    "sha256": "e678913120de01dff07815d4e834f39cd5b689053958d9771078938db494935f"
+  },
+  {
+    "id": "lib-mirror-round",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-mirror-round",
+    "sha256": "c27682a42660afb70f7c1d0adb5ae19dee7109797e4524f11eef3e70bcd461e5"
+  },
+  {
+    "id": "lib-plant-pot",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-plant-pot",
+    "sha256": "58b421d61996a32ab524d10c4f09fbdbecd1ab53ce362e2fc0689755779d1e9f"
+  },
+  {
+    "id": "lib-sandwich",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-sandwich",
+    "sha256": "046b0123a883ef4d6a7e495af9ec1bee29df15f8980b351a49746603ae05f7c4"
+  },
+  {
+    "id": "lib-recycle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-recycle",
+    "sha256": "db4fe4e490c8788b2500bf44cbf1338116e18c8bd33b1d15d5a6d9aad8743bad"
+  },
+  {
+    "id": "lib-refrigerator",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-refrigerator",
+    "sha256": "e49e3e03d30c76b69557713796b5b945ecc059bf9c059715e52c353f8b3dd0e8"
+  },
+  {
+    "id": "lib-pizza",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pizza",
+    "sha256": "abeeb9e3c31626bc196851db78aa97832bf67f285d78dc8ddcb6164ff70c65f3"
+  },
+  {
+    "id": "lib-lamp-desk",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-lamp-desk",
+    "sha256": "cc481a37f5334baf19e5ca36fc68b772a8804368f898ec299bc8233e55052a00"
+  },
+  {
+    "id": "lib-shopping-basket",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shopping-basket",
+    "sha256": "1b79a014696b51ddc7f4e98d128a88847f8d3a8e245c71b5065932220b749739"
+  },
+  {
+    "id": "lib-school",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-school",
+    "sha256": "753c21c4067bf87a6a4d9927fe1dc1c68ef77196c41aed553abf1f334779c80c"
+  },
+  {
+    "id": "lib-pill",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-pill",
+    "sha256": "f1e670554319de7d6aa3f8e2e8877a1d77546131e7c23c81f039b1dd671edc11"
+  },
+  {
+    "id": "lib-shirt",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shirt",
+    "sha256": "f87836bf5c5a86eff375d9259f5ee5836db3c89a17647ceae1c3982f8587898d"
+  },
+  {
+    "id": "lib-sparkle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-sparkle",
+    "sha256": "25a0c3cc9a3a733ca4b6278122c674eee8ba1c02ffe2773656a2a1c61a988568"
+  },
+  {
+    "id": "lib-rainbow",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-rainbow",
+    "sha256": "31b804d334b264739ad46c31eccbc56896f9d1177850286a506b529b41564022"
+  },
+  {
+    "id": "lib-sofa",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-sofa",
+    "sha256": "f9bf042c09474645082b6b21ede88bc59ea58268c8afa60f9492abfa6214b2f3"
+  },
+  {
+    "id": "lib-stethoscope",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-stethoscope",
+    "sha256": "31dab6f61327822cd64f05f83814da657e3358ca5277076dc7669da8f6a0723f"
+  },
+  {
+    "id": "lib-sunrise",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-sunrise",
+    "sha256": "64ffc506b0df94903b2c87db26a4c360d9c7424eba3fcef4ff84fbe7046ef007"
+  },
+  {
+    "id": "lib-sun",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-sun",
+    "sha256": "703b5ca5730a04edb5642103ce8a6d20e2d53565a47b7e98b002e0089f70467d"
+  },
+  {
+    "id": "lib-syringe",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-syringe",
+    "sha256": "e309733af5ee2ec6cc45e036ed4ae14a2d3988f90d51825a3d557c40ab4bb6e9"
+  },
+  {
+    "id": "lib-thermometer-sun",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-thermometer-sun",
+    "sha256": "d94c007c7272d746fae5b559227a68fa45502a42eb832db1176e299462eb9aac"
+  },
+  {
+    "id": "lib-thermometer",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-thermometer",
+    "sha256": "7bf17657705e38bcc6c2a18c3501e3c87dc866b88be9f7b84961bf1b7d42e262"
+  },
+  {
+    "id": "lib-sunset",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-sunset",
+    "sha256": "f69057d572818677523cfbec15e0fd08c7cb209ef4cf64502b3c57c1eed16fb5"
+  },
+  {
+    "id": "lib-university",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-university",
+    "sha256": "d8ab69382cbdb6225e1b766d1dc513404138858968eeeace7ad8b4aecb870dcb"
+  },
+  {
+    "id": "lib-toolbox",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-toolbox",
+    "sha256": "dc4db1e6a7b7b509374d9d22732a2b733cd4310f7dca12ecd2ed2e77048b794c"
+  },
+  {
+    "id": "lib-tornado",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-tornado",
+    "sha256": "b38f027550e2b3449f2db02d322ff9318d0fceafe9d74f21e4d092623e322ab8"
+  },
+  {
+    "id": "lib-trees",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-trees",
+    "sha256": "a62dd2fc4072bfe8cadc9b524f008d0ecf2df75c9d195ee8149eebcb8619dfe0"
+  },
+  {
+    "id": "lib-umbrella",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-umbrella",
+    "sha256": "2c6cdb47a031b010e70a81341552e1bc19b393b939e6fdb2c110233234d59767"
+  },
+  {
+    "id": "lib-wind",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wind",
+    "sha256": "5383a8e1009b6ecb355e1296db7339698d9bea5a7621edddf1970acb5ebd356a"
+  },
+  {
+    "id": "lib-utensils",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-utensils",
+    "sha256": "bf7e2720d8b5538304a39423abfe4812466725974d2627c8b89a6bd652e2b1eb"
+  },
+  {
+    "id": "snowflake",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=snowflake",
+    "sha256": "7a2747e967e1610e488a33ccfab28cd2bc32e7d5876c6102fa436254beafa192"
+  },
+  {
+    "id": "lib-waves",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-waves",
+    "sha256": "5981d1c07f7d8a54f7f5b179701d9d198b4d781379fb051ebd30d9dd9e7347c7"
+  },
+  {
+    "id": "lib-utensils-crossed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-utensils-crossed",
+    "sha256": "54c9cfe613c42a64dfc97de82933afa67f36a9a54db13a2b23f3768d22a87217"
+  },
+  {
+    "id": "alert-triangle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=alert-triangle",
+    "sha256": "23fefe4a69b127ffebc470837f469a194460ebc64814dfe6a02337489b72f40e"
+  },
+  {
+    "id": "wrench",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=wrench",
+    "sha256": "f51006b666bce495a4d90e11150f792bb0524d53abac8039d8a675b3cd06c775"
+  },
+  {
+    "id": "lib-whistle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-whistle",
+    "sha256": "6e25c617d1eaee1efb164a3287df2ea4b1f2e266ef0b82810a49e744038e4769"
+  },
+  {
+    "id": "check-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=check-2",
+    "sha256": "f6db4e21971572a2730e75e4213e6e97dcc29649470fad2ecd453566d6fd6984"
+  },
+  {
+    "id": "eye-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=eye-off",
+    "sha256": "7d18be51d6cf5c730ef126a59bc03effa794b9c2dc25a1155dca52fdd2e604ce"
+  },
+  {
+    "id": "check-circle-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=check-circle-2",
+    "sha256": "0b6b9993762037c86011ae3c28a12f88ebb04ee735755fba11b2ca5f865cdf63"
+  },
+  {
+    "id": "check-circle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=check-circle",
+    "sha256": "5ee7beda03b55d6a9c2a9852e542e5b9d9103810166d6cb12e160cf75a311188"
+  },
+  {
+    "id": "flame",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=flame",
+    "sha256": "4a383cd23817ee4eaa45641a77eee068e1fd0f09e90c8549044c6828d9093800"
+  },
+  {
+    "id": "lib-washing-machine",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-washing-machine",
+    "sha256": "69a5a428a82aebca8f35b8608f781270afce93414ab7f4ac9808670170fb6c79"
+  },
+  {
+    "id": "help-circle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=help-circle",
+    "sha256": "1f41309d7b472d095064a839c5a9514feb5e93bbedbff04e96275703d517ad01"
+  },
+  {
+    "id": "lib-wine",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wine",
+    "sha256": "9f11ceef8b33888eb6056c57eb74315dbcd9716741e11cbba40947882238e0d7"
+  },
+  {
+    "id": "lib-bell-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bell-check",
+    "sha256": "1928aeb4f4666bcccc7160067f94a35eeb4509cdbbbd5e45bbf7a3d5bf0bea07"
+  },
+  {
+    "id": "lib-bell-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bell-off",
+    "sha256": "be676b6341dae7f6b3b62b5fd9d2ed8c7809d59f80f28c3cbb9fab8e64ffd737"
+  },
+  {
+    "id": "lib-bell-dot",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bell-dot",
+    "sha256": "ed0f046fa45473c6d04dc3d024c16a78a50a93bb645af5b03f4a4bca3ab78213"
+  },
+  {
+    "id": "eye",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=eye",
+    "sha256": "6a5d8d3311d2b0561c87020c71a89c751eef70b0fe4e478aaf57b64981ab308e"
+  },
+  {
+    "id": "lib-bomb",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-bomb",
+    "sha256": "78ce31aaa038e90731fdab05178eeb584f2fe3198c20d0dea56d29ee317a0b7d"
+  },
+  {
+    "id": "lib-circle-dashed",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-dashed",
+    "sha256": "5cac9f80f8bc92c4b86f13a7087c78a04d62c5886335bbd1d10c8ef969e47d9f"
+  },
+  {
+    "id": "lib-circle-alert",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-alert",
+    "sha256": "89e60c43ebba3caa86860448b0be173181c6a00c50a38ae1059d8688c7ce2cfb"
+  },
+  {
+    "id": "lib-circle-dashed-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-dashed-check",
+    "sha256": "2e36143489ffd3b70a924c6874e3d628d3991ba8518c44637a36675dd1a23cf6"
+  },
+  {
+    "id": "lib-frown",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-frown",
+    "sha256": "4e489fc9ae8d71cf3b8074ad0f5e8e68b94d664af8f5e0be4987bc51d15fcd37"
+  },
+  {
+    "id": "lib-ban",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ban",
+    "sha256": "42ae9839537153303583208f424ab298d024ef63450a5737ed159c67990009f1"
+  },
+  {
+    "id": "lib-circle-stop",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-stop",
+    "sha256": "c7160480b3987f0eb842cb1eed72e8272199a2c683d93a7bf4e5c5a9d29a7940"
+  },
+  {
+    "id": "lib-circle-pause",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-pause",
+    "sha256": "557971c45972bd8f416d4d2414ff7ae5df7be0951a8c4f8a85b3c6baf223edd2"
+  },
+  {
+    "id": "lib-ghost",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-ghost",
+    "sha256": "347564785ec4a6c39c13986603c287cfc0bb60de3de203996c382d4b0f7752d4"
+  },
+  {
+    "id": "lib-circle-dot",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-dot",
+    "sha256": "9c9defc490faa45b78ae9062e4549cb79711187f346272ddf6eeec3d3d5e1cf3"
+  },
+  {
+    "id": "lib-info",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-info",
+    "sha256": "5d0a385774c3e456149836a3989609f53b695a8de5c0300795e09fbdd3d36897"
+  },
+  {
+    "id": "lib-loader-pinwheel",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-loader-pinwheel",
+    "sha256": "62616f51fac6106e4aed63a0f8f5842bc5354bf7df6898bf3af4a4af31957608"
+  },
+  {
+    "id": "lib-loader",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-loader",
+    "sha256": "9e68f25cb468b85b9019f006ec97817a6ff3efcf9c8eb66a1e480151f44f0e65"
+  },
+  {
+    "id": "lib-meh",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-meh",
+    "sha256": "8ba3e43ae73b201328f17a8b3f722724da2980ab7923046b4d670f445997c0e1"
+  },
+  {
+    "id": "lib-octagon-alert",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-octagon-alert",
+    "sha256": "8d300ea7769dbaaf65aa21597dbaf289cedbb8b156dcaf6321ec26514975e1a4"
+  },
+  {
+    "id": "lib-octagon",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-octagon",
+    "sha256": "7cc2fdb63e35787bcd57589cafd4ec5de5e69faa43a4c711957fc874c53c2fbc"
+  },
+  {
+    "id": "lib-octagon-pause",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-octagon-pause",
+    "sha256": "64ef35cf2e724f50431fc0c49c3a4da5085a499f9f9673a0eeabfb671153d018"
+  },
+  {
+    "id": "lib-octagon-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-octagon-x",
+    "sha256": "753d761fe4506e643d214465a1696ff241c3cb42a075dc3102b155c693553ac1"
+  },
+  {
+    "id": "lib-circle-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-circle-x",
+    "sha256": "49242bab0f27b78dcd6828e948804c8f33fe1586d5361fc7e78d9a74bc87184f"
+  },
+  {
+    "id": "lib-shield-alert",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shield-alert",
+    "sha256": "aca2318747e7ad2f37ffb162b45140b951ba872312650923decb8d92c41b9802"
+  },
+  {
+    "id": "lib-laugh",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-laugh",
+    "sha256": "28583c2a3f42009fbf48695000182cc4733d1468ddab39a00f3c678538152f89"
+  },
+  {
+    "id": "lib-siren-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-siren-off",
+    "sha256": "ff69b616849c4dabe79d194ed089361a931ee82b48158f14388b46822144de1f"
+  },
+  {
+    "id": "lib-shield-x",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shield-x",
+    "sha256": "7bcf7ae092abf7e365ca568d5a8141abcace6812368bbd3166aaf007af63f368"
+  },
+  {
+    "id": "lib-shield-plus",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shield-plus",
+    "sha256": "36ff7ed7e5d159db21e72ca3bcb07fe4f241225716d547f0de3a774e5cc3bd26"
+  },
+  {
+    "id": "lib-shield-lock",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shield-lock",
+    "sha256": "9e8ea7b101f0bd069c376f6aade564e7e856c7457986800709b0534e8d528dbf"
+  },
+  {
+    "id": "lib-shield-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shield-off",
+    "sha256": "11a35a8f676cbc6f39a3c6b0e9bc5defb39cf2635ed2b4c0c1e25259f872c525"
+  },
+  {
+    "id": "lib-square-check",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-square-check",
+    "sha256": "eba5767230132b092956e087a35d2c9a6b5c49d42ca738a68d0166d37044ac6a"
+  },
+  {
+    "id": "lib-radiation",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-radiation",
+    "sha256": "666c255b82c38badb05b59562881d17f219a3b01e27dd04e69d6243e57cbdccf"
+  },
+  {
+    "id": "lib-square-check-big",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-square-check-big",
+    "sha256": "9c13222532511a45c6874b458d193668dbdbb8b89dc005fe13fa2aed206c71b4"
+  },
+  {
+    "id": "lib-skull",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-skull",
+    "sha256": "bf117e655f75d94418bf651e7bdde6d7212752ceb01ceca73b7513946b49a038"
+  },
+  {
+    "id": "lib-triangle",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-triangle",
+    "sha256": "560bc78b28256b3f32c76216c9aaba464d6769f056522b0e6765f53827c2c498"
+  },
+  {
+    "id": "lib-siren",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-siren",
+    "sha256": "016ff99312dcbec464efe81cba4a6e04b6b32a45ec1316f4defe4c0387594936"
+  },
+  {
+    "id": "loader-2",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=loader-2",
+    "sha256": "d9fec950b07169d6ba6911ffc5da4df4c8ff00a6667df8f6293e7bf3a5a6ec8e"
+  },
+  {
+    "id": "lightbulb",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lightbulb",
+    "sha256": "7f7b5918111909fa09ea088b12f77928cb3392387ca9327c16e1ec8f0d55c3f0"
+  },
+  {
+    "id": "spinner",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=spinner",
+    "sha256": "1756125f53a9ed648882a3dbdbc1fd67767d09261c93be6b63bc105774a5faf6"
+  },
+  {
+    "id": "lib-wifi-off",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-wifi-off",
+    "sha256": "c46958ce4b9bc0fc9fd934a96834c6b5d445a725e5fd2e534b2dd2c04da4fe48"
+  },
+  {
+    "id": "thumbs-down",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=thumbs-down",
+    "sha256": "228d386f031788c54d00eca65b2c867e14db65bb475b6e39cad6875d609ae086"
+  },
+  {
+    "id": "lib-shield-ban",
+    "url": "https://ai.dnbox.cn/icon/api.php?action=svg&id=lib-shield-ban",
+    "sha256": "27701416b0c6993018951c8bfb428e21feb54e697bb41c5105907ccec395ee0d"
+  }
+]
