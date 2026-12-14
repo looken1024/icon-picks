@@ -75,7 +75,6 @@
 - airbuds-case-open-broken (`solar-airbuds-case-open-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-case-open-line-duotone (`solar-airbuds-case-open-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-case-open-outline (`solar-airbuds-case-open-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- airbuds-case-outline (`solar-airbuds-case-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-charge-bold (`solar-airbuds-charge-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-charge-bold-duotone (`solar-airbuds-charge-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-charge-broken (`solar-airbuds-charge-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -88,6 +87,7 @@
 - airbuds-check-line-duotone (`solar-airbuds-check-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-check-linear (`solar-airbuds-check-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-check-outline (`solar-airbuds-check-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- airbuds-case-outline (`solar-airbuds-case-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-left-bold (`solar-airbuds-left-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-left-bold-duotone (`solar-airbuds-left-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - airbuds-left-broken (`solar-airbuds-left-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -246,8 +246,6 @@
 - archive-minimalistic-bold-duotone (`solar-archive-minimalistic-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-minimalistic-broken (`solar-archive-minimalistic-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-minimalistic-line-duotone (`solar-archive-minimalistic-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- archive-minimalistic-outline (`solar-archive-minimalistic-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- archive-outline (`solar-archive-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-up-bold (`solar-archive-up-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-up-bold-duotone (`solar-archive-up-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-up-broken (`solar-archive-up-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -259,6 +257,8 @@
 - archive-up-minimalistic-outline (`solar-archive-up-minimalistic-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-up-minimlistic-bold (`solar-archive-up-minimlistic-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-up-minimlistic-bold-duotone (`solar-archive-up-minimlistic-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- archive-outline (`solar-archive-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- archive-minimalistic-outline (`solar-archive-minimalistic-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-up-minimlistic-broken (`solar-archive-up-minimlistic-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-up-minimlistic-line-duotone (`solar-archive-up-minimlistic-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - archive-up-minimlistic-outline (`solar-archive-up-minimlistic-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -535,6 +535,7 @@
 - bedside-table-2-bold-duotone (`solar-bedside-table-2-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-2-broken (`solar-bedside-table-2-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-2-line-duotone (`solar-bedside-table-2-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- bedside-table-2-outline (`solar-bedside-table-2-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-3-bold (`solar-bedside-table-3-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-3-bold-duotone (`solar-bedside-table-3-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-3-broken (`solar-bedside-table-3-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -549,7 +550,6 @@
 - bedside-table-bold (`solar-bedside-table-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-bold-duotone (`solar-bedside-table-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-broken (`solar-bedside-table-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- bedside-table-2-outline (`solar-bedside-table-2-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-line-duotone (`solar-bedside-table-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bedside-table-outline (`solar-bedside-table-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bell-bing-bold (`solar-bell-bing-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -630,10 +630,10 @@
 - black-hole-3-line-duotone (`solar-black-hole-3-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - black-hole-3-outline (`solar-black-hole-3-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - black-hole-bold (`solar-black-hole-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- black-hole-bold-duotone (`solar-black-hole-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - black-hole-broken (`solar-black-hole-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - black-hole-linear (`solar-black-hole-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - black-hole-outline (`solar-black-hole-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- black-hole-bold-duotone (`solar-black-hole-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bluetooth-bold (`solar-bluetooth-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bluetooth-bold-duotone (`solar-bluetooth-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bluetooth-broken (`solar-bluetooth-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -709,7 +709,7 @@
 - bone-crack-line-duotone (`solar-bone-crack-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bone-crack-linear (`solar-bone-crack-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bone-crack-outline (`solar-bone-crack-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- bone-fracture-bold (`solar-bone-fracture-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- bone-fracture-bold-duotone (`solar-bone-fracture-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bone-fracture-broken (`solar-bone-fracture-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bone-fracture-line-duotone (`solar-bone-fracture-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bone-fracture-outline (`solar-bone-fracture-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -765,6 +765,7 @@
 - bookmark-opened-line-duotone (`solar-bookmark-opened-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-opened-linear (`solar-bookmark-opened-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-opened-outline (`solar-bookmark-opened-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- bookmark-outline (`solar-bookmark-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-square-bold (`solar-bookmark-square-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-square-bold-duotone (`solar-bookmark-square-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-square-broken (`solar-bookmark-square-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -772,7 +773,6 @@
 - bookmark-square-minimalistic-bold (`solar-bookmark-square-minimalistic-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-square-minimalistic-bold-duotone (`solar-bookmark-square-minimalistic-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-square-minimalistic-broken (`solar-bookmark-square-minimalistic-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- bookmark-outline (`solar-bookmark-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-square-minimalistic-line-duotone (`solar-bookmark-square-minimalistic-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-square-minimalistic-outline (`solar-bookmark-square-minimalistic-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bookmark-square-outline (`solar-bookmark-square-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -788,7 +788,6 @@
 - bot-line-duotone (`solar-bot-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bot-outline (`solar-bot-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bottle-bold (`solar-bottle-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- bottle-bold-duotone (`solar-bottle-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bottle-broken (`solar-bottle-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bottle-line-duotone (`solar-bottle-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bottle-linear (`solar-bottle-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -803,6 +802,7 @@
 - box-bold-duotone (`solar-box-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - box-broken (`solar-box-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - box-line-duotone (`solar-box-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- bottle-bold-duotone (`solar-bottle-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - box-minimalistic-bold (`solar-box-minimalistic-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - box-minimalistic-bold-duotone (`solar-box-minimalistic-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - box-minimalistic-broken (`solar-box-minimalistic-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -846,7 +846,6 @@
 - buildings-2-bold-duotone (`solar-buildings-2-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - buildings-2-broken (`solar-buildings-2-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - buildings-2-line-duotone (`solar-buildings-2-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- buildings-2-outline (`solar-buildings-2-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - buildings-3-bold (`solar-buildings-3-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - buildings-3-bold-duotone (`solar-buildings-3-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - buildings-3-broken (`solar-buildings-3-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -859,6 +858,7 @@
 - buildings-outline (`solar-buildings-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bus-bold (`solar-bus-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bus-bold-duotone (`solar-bus-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- buildings-2-outline (`solar-buildings-2-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bus-broken (`solar-bus-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bus-line-duotone (`solar-bus-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - bus-outline (`solar-bus-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -1219,7 +1219,6 @@
 - chat-square-2-bold-duotone (`solar-chat-square-2-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-2-broken (`solar-chat-square-2-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-2-line-duotone (`solar-chat-square-2-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- chat-square-2-outline (`solar-chat-square-2-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-arrow-bold (`solar-chat-square-arrow-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-arrow-bold-duotone (`solar-chat-square-arrow-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-arrow-broken (`solar-chat-square-arrow-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -1233,6 +1232,7 @@
 - chat-square-call-broken (`solar-chat-square-call-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-call-line-duotone (`solar-chat-square-call-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-call-outline (`solar-chat-square-call-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- chat-square-2-outline (`solar-chat-square-2-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-check-bold (`solar-chat-square-check-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-check-bold-duotone (`solar-chat-square-check-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - chat-square-check-broken (`solar-chat-square-check-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -1563,10 +1563,10 @@
 - code-scan-bold-duotone (`solar-code-scan-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - code-scan-broken (`solar-code-scan-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - code-scan-line-duotone (`solar-code-scan-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- code-scan-outline (`solar-code-scan-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - code-square-bold (`solar-code-square-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - code-square-bold-duotone (`solar-code-square-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - code-square-broken (`solar-code-square-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- code-scan-outline (`solar-code-scan-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - code-square-line-duotone (`solar-code-square-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - code-square-linear (`solar-code-square-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - code-square-outline (`solar-code-square-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -1613,7 +1613,6 @@
 - conditioner-line-duotone (`solar-conditioner-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - conditioner-linear (`solar-conditioner-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - conditioner-outline (`solar-conditioner-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- confetti-bold (`solar-confetti-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - confetti-bold-duotone (`solar-confetti-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - confetti-broken (`solar-confetti-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - confetti-line-duotone (`solar-confetti-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -1626,6 +1625,7 @@
 - confetti-minimalistic-outline (`solar-confetti-minimalistic-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - confetti-outline (`solar-confetti-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - confounded-circle-bold (`solar-confounded-circle-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- confetti-bold (`solar-confetti-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - confounded-circle-bold-duotone (`solar-confounded-circle-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - confounded-circle-broken (`solar-confounded-circle-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - confounded-circle-line-duotone (`solar-confounded-circle-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -1712,8 +1712,7 @@
 - crown-outline (`solar-crown-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - crown-star-bold (`solar-crown-star-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - crown-star-bold-duotone (`solar-crown-star-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- crown-star-broken (`solar-crown-star-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- crown-star-line-duotone (`solar-crown-star-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- crown-star-linear (`solar-crown-star-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - crown-star-outline (`solar-crown-star-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - cup-bold (`solar-cup-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - cup-bold-duotone (`solar-cup-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -1725,6 +1724,7 @@
 - cup-first-outline (`solar-cup-first-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - cup-hot-bold (`solar-cup-hot-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - cup-hot-bold-duotone (`solar-cup-hot-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- crown-star-broken (`solar-crown-star-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - cup-hot-broken (`solar-cup-hot-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - cup-hot-line-duotone (`solar-cup-hot-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - cup-hot-linear (`solar-cup-hot-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -2464,7 +2464,6 @@
 - gallery-remove-line-duotone (`solar-gallery-remove-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gallery-remove-outline (`solar-gallery-remove-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gallery-round-bold (`solar-gallery-round-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- gallery-round-bold-duotone (`solar-gallery-round-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gallery-round-broken (`solar-gallery-round-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gallery-round-line-duotone (`solar-gallery-round-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gallery-round-linear (`solar-gallery-round-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -2477,8 +2476,8 @@
 - gallery-wide-bold-duotone (`solar-gallery-wide-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gallery-wide-broken (`solar-gallery-wide-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gallery-wide-line-duotone (`solar-gallery-wide-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- gallery-round-bold-duotone (`solar-gallery-round-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gallery-wide-linear (`solar-gallery-wide-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- gallery-wide-outline (`solar-gallery-wide-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gameboy-bold (`solar-gameboy-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gameboy-bold-duotone (`solar-gameboy-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gameboy-broken (`solar-gameboy-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -2491,6 +2490,7 @@
 - gamepad-charge-bold-duotone (`solar-gamepad-charge-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gamepad-charge-broken (`solar-gamepad-charge-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gamepad-charge-line-duotone (`solar-gamepad-charge-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- gallery-wide-outline (`solar-gallery-wide-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gamepad-charge-outline (`solar-gamepad-charge-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gamepad-line-duotone (`solar-gamepad-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gamepad-minimalistic-bold (`solar-gamepad-minimalistic-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -2519,7 +2519,6 @@
 - gas-station-broken (`solar-gas-station-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gas-station-line-duotone (`solar-gas-station-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gas-station-linear (`solar-gas-station-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- gas-station-outline (`solar-gas-station-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - ghost-bold (`solar-ghost-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - ghost-bold-duotone (`solar-ghost-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - ghost-broken (`solar-ghost-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -2532,6 +2531,7 @@
 - ghost-smile-outline (`solar-ghost-smile-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gift-bold (`solar-gift-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gift-bold-duotone (`solar-gift-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- gas-station-outline (`solar-gas-station-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gift-broken (`solar-gift-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gift-line-duotone (`solar-gift-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - gift-outline (`solar-gift-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -2882,13 +2882,13 @@
 - inbox-line-duotone (`solar-inbox-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-line-line-duotone (`solar-inbox-line-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-line-outline (`solar-inbox-line-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- inbox-out-bold (`solar-inbox-out-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-out-bold-duotone (`solar-inbox-out-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-out-broken (`solar-inbox-out-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-out-line-duotone (`solar-inbox-out-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-out-outline (`solar-inbox-out-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-outline (`solar-inbox-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-unread-bold (`solar-inbox-unread-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- inbox-out-bold (`solar-inbox-out-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-unread-bold-duotone (`solar-inbox-unread-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-unread-broken (`solar-inbox-unread-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - inbox-unread-line-duotone (`solar-inbox-unread-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -4199,6 +4199,7 @@
 - plus-minus-broken (`solar-plus-minus-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - plus-minus-line-duotone (`solar-plus-minus-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - plus-minus-linear (`solar-plus-minus-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- plus-minus-outline (`solar-plus-minus-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - podcast-bold (`solar-podcast-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - podcast-bold-duotone (`solar-podcast-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - podcast-broken (`solar-podcast-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -4211,7 +4212,6 @@
 - point-on-map-line-duotone (`solar-point-on-map-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - point-on-map-outline (`solar-point-on-map-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - point-on-map-perspective-bold (`solar-point-on-map-perspective-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- plus-minus-outline (`solar-plus-minus-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - point-on-map-perspective-bold-duotone (`solar-point-on-map-perspective-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - point-on-map-perspective-broken (`solar-point-on-map-perspective-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - point-on-map-perspective-line-duotone (`solar-point-on-map-perspective-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -4276,15 +4276,15 @@
 - pulse-broken (`solar-pulse-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - pulse-line-duotone (`solar-pulse-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - pulse-outline (`solar-pulse-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- qr-code-bold (`solar-qr-code-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - qr-code-bold-duotone (`solar-qr-code-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - qr-code-broken (`solar-qr-code-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - qr-code-line-duotone (`solar-qr-code-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - qr-code-linear (`solar-qr-code-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- qr-code-outline (`solar-qr-code-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - question-circle-bold (`solar-question-circle-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - question-circle-bold-duotone (`solar-question-circle-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - question-circle-broken (`solar-question-circle-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- qr-code-outline (`solar-qr-code-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- qr-code-bold (`solar-qr-code-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - question-circle-line-duotone (`solar-question-circle-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - question-circle-linear (`solar-question-circle-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - question-circle-outline (`solar-question-circle-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -5595,10 +5595,10 @@
 - star-fall-minimalistic-bold (`solar-star-fall-minimalistic-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-fall-minimalistic-broken (`solar-star-fall-minimalistic-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-fall-minimalistic-line-duotone (`solar-star-fall-minimalistic-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- star-fall-minimalistic-outline (`solar-star-fall-minimalistic-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-fall-outline (`solar-star-fall-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-outline (`solar-star-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rainbow-bold (`solar-star-rainbow-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- star-fall-minimalistic-outline (`solar-star-fall-minimalistic-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rainbow-broken (`solar-star-rainbow-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rainbow-line-duotone (`solar-star-rainbow-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rainbow-linear (`solar-star-rainbow-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -5607,17 +5607,18 @@
 - star-ring-bold-duotone (`solar-star-ring-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-ring-broken (`solar-star-ring-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-ring-line-duotone (`solar-star-ring-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- star-ring-outline (`solar-star-ring-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rings-bold (`solar-star-rings-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rings-bold-duotone (`solar-star-rings-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rings-broken (`solar-star-rings-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rings-line-duotone (`solar-star-rings-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-rings-outline (`solar-star-rings-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- star-ring-outline (`solar-star-ring-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-shine-bold (`solar-star-shine-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-shine-bold-duotone (`solar-star-shine-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-shine-broken (`solar-star-shine-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-shine-line-duotone (`solar-star-shine-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - star-shine-outline (`solar-star-shine-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- stars-2-bold (`solar-stars-2-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - stars-2-bold-duotone (`solar-stars-2-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - stars-2-broken (`solar-stars-2-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - stars-2-line-duotone (`solar-stars-2-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -5625,7 +5626,6 @@
 - stars-bold (`solar-stars-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - stars-broken (`solar-stars-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - stars-line-bold (`solar-stars-line-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- stars-2-bold (`solar-stars-2-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - stars-line-bold-duotone (`solar-stars-line-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - stars-line-broken (`solar-stars-line-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - stars-line-duotone (`solar-stars-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6137,7 +6137,6 @@
 - tuning-3-broken (`solar-tuning-3-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-3-line-duotone (`solar-tuning-3-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-3-linear (`solar-tuning-3-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- tuning-3-outline (`solar-tuning-3-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-4-bold (`solar-tuning-4-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-4-bold-duotone (`solar-tuning-4-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-4-broken (`solar-tuning-4-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6152,6 +6151,7 @@
 - tuning-outline (`solar-tuning-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-square-2-bold (`solar-tuning-square-2-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-square-2-bold-duotone (`solar-tuning-square-2-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- tuning-3-outline (`solar-tuning-3-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-square-2-broken (`solar-tuning-square-2-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-square-2-line-duotone (`solar-tuning-square-2-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - tuning-square-2-outline (`solar-tuning-square-2-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6222,7 +6222,6 @@
 - undo-left-square-bold-duotone (`solar-undo-left-square-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-left-square-broken (`solar-undo-left-square-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-left-square-line-duotone (`solar-undo-left-square-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- undo-left-square-outline (`solar-undo-left-square-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-right-bold (`solar-undo-right-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-right-bold-duotone (`solar-undo-right-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-right-broken (`solar-undo-right-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6234,6 +6233,7 @@
 - undo-right-round-linear (`solar-undo-right-round-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-right-round-square-bold (`solar-undo-right-round-square-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-right-round-square-bold-duotone (`solar-undo-right-round-square-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- undo-left-square-outline (`solar-undo-left-square-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-right-round-square-broken (`solar-undo-right-round-square-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-right-round-square-line-duotone (`solar-undo-right-round-square-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - undo-right-round-square-outline (`solar-undo-right-round-square-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6303,7 +6303,6 @@
 - usb-square-bold-duotone (`solar-usb-square-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - usb-square-broken (`solar-usb-square-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - usb-square-line-duotone (`solar-usb-square-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- usb-square-outline (`solar-usb-square-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - user-block-bold (`solar-user-block-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - user-block-bold-duotone (`solar-user-block-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - user-block-broken (`solar-user-block-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6315,6 +6314,7 @@
 - user-block-rounded-line-duotone (`solar-user-block-rounded-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - user-block-rounded-outline (`solar-user-block-rounded-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - user-bold (`solar-user-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- usb-square-outline (`solar-usb-square-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - user-broken (`solar-user-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - user-check-bold (`solar-user-check-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - user-check-bold-duotone (`solar-user-check-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6422,7 +6422,6 @@
 - verified-check-bold-duotone (`solar-verified-check-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - verified-check-broken (`solar-verified-check-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - verified-check-line-duotone (`solar-verified-check-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- verified-check-outline (`solar-verified-check-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - video-frame-2-bold (`solar-video-frame-2-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - video-frame-2-bold-duotone (`solar-video-frame-2-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - video-frame-2-broken (`solar-video-frame-2-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6437,6 +6436,7 @@
 - video-frame-cut-2-broken (`solar-video-frame-cut-2-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - video-frame-cut-2-line-duotone (`solar-video-frame-cut-2-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - video-frame-cut-2-linear (`solar-video-frame-cut-2-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- verified-check-outline (`solar-verified-check-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - video-frame-cut-2-outline (`solar-video-frame-cut-2-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - video-frame-cut-bold (`solar-video-frame-cut-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - video-frame-cut-bold-duotone (`solar-video-frame-cut-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6642,7 +6642,6 @@
 - webcam-off-broken (`solar-webcam-off-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - webcam-off-line-duotone (`solar-webcam-off-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - webcam-off-linear (`solar-webcam-off-linear`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
-- webcam-off-outline (`solar-webcam-off-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - webcam-outline (`solar-webcam-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - weigher-bold-duotone (`solar-weigher-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - wheel-angle-bold (`solar-wheel-angle-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6656,6 +6655,7 @@
 - wheel-broken (`solar-wheel-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - wheel-line-duotone (`solar-wheel-line-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - wheel-outline (`solar-wheel-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
+- webcam-off-outline (`solar-webcam-off-outline`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - whisk-bold (`solar-whisk-bold`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - whisk-bold-duotone (`solar-whisk-bold-duotone`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
 - whisk-broken (`solar-whisk-broken`) — CC-BY-4.0 — 来源：https://api.motucloud.com/api/solar.json
@@ -6959,6 +6959,7 @@
 - align-left-bold-duotone (`solar-align-left-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-left-bold-duotone
 - align-left-broken (`solar-align-left-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-left-broken
 - align-left-line-duotone (`solar-align-left-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-left-line-duotone
+- align-left-outline (`solar-align-left-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-left-outline
 - align-right-bold (`solar-align-right-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-right-bold
 - align-right-bold-duotone (`solar-align-right-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-right-bold-duotone
 - align-right-broken (`solar-align-right-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-right-broken
@@ -6970,7 +6971,6 @@
 - align-top-line-duotone (`solar-align-top-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-top-line-duotone
 - align-top-outline (`solar-align-top-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-top-outline
 - align-vertical-center-bold (`solar-align-vertical-center-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-vertical-center-bold
-- align-left-outline (`solar-align-left-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-left-outline
 - align-vertical-center-bold-duotone (`solar-align-vertical-center-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-vertical-center-bold-duotone
 - align-vertical-center-broken (`solar-align-vertical-center-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-vertical-center-broken
 - align-vertical-center-line-duotone (`solar-align-vertical-center-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736align-vertical-center-line-duotone
@@ -8377,7 +8377,6 @@
 - copyright-outline (`solar-copyright-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736copyright-outline
 - corkscrew-bold (`solar-corkscrew-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736corkscrew-bold
 - corkscrew-bold-duotone (`solar-corkscrew-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736corkscrew-bold-duotone
-- corkscrew-broken (`solar-corkscrew-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736corkscrew-broken
 - corkscrew-line-duotone (`solar-corkscrew-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736corkscrew-line-duotone
 - corkscrew-linear (`solar-corkscrew-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736corkscrew-linear
 - corkscrew-outline (`solar-corkscrew-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736corkscrew-outline
@@ -8391,6 +8390,7 @@
 - course-down-broken (`solar-course-down-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736course-down-broken
 - course-down-line-duotone (`solar-course-down-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736course-down-line-duotone
 - course-down-linear (`solar-course-down-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736course-down-linear
+- corkscrew-broken (`solar-corkscrew-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736corkscrew-broken
 - course-up-bold (`solar-course-up-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736course-up-bold
 - course-up-bold-duotone (`solar-course-up-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736course-up-bold-duotone
 - course-up-broken (`solar-course-up-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736course-up-broken
@@ -8475,7 +8475,6 @@
 - cup-star-broken (`solar-cup-star-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736cup-star-broken
 - cup-star-line-duotone (`solar-cup-star-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736cup-star-line-duotone
 - cup-star-linear (`solar-cup-star-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736cup-star-linear
-- cup-star-outline (`solar-cup-star-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736cup-star-outline
 - cursor-bold (`solar-cursor-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736cursor-bold
 - cursor-bold-duotone (`solar-cursor-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736cursor-bold-duotone
 - cursor-broken (`solar-cursor-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736cursor-broken
@@ -8489,6 +8488,7 @@
 - danger-bold (`solar-danger-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736danger-bold
 - danger-bold-duotone (`solar-danger-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736danger-bold-duotone
 - danger-broken (`solar-danger-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736danger-broken
+- cup-star-outline (`solar-cup-star-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736cup-star-outline
 - danger-circle-bold (`solar-danger-circle-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736danger-circle-bold
 - danger-circle-bold-duotone (`solar-danger-circle-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736danger-circle-bold-duotone
 - danger-circle-broken (`solar-danger-circle-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736danger-circle-broken
@@ -10463,9 +10463,9 @@
 - notification-unread-lines-line-duotone (`solar-notification-unread-lines-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736notification-unread-lines-line-duotone
 - notification-unread-lines-outline (`solar-notification-unread-lines-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736notification-unread-lines-outline
 - notification-unread-outline (`solar-notification-unread-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736notification-unread-outline
+- object-scan-bold (`solar-object-scan-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736object-scan-bold
 - object-scan-bold-duotone (`solar-object-scan-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736object-scan-bold-duotone
 - object-scan-broken (`solar-object-scan-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736object-scan-broken
-- object-scan-bold (`solar-object-scan-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736object-scan-bold
 - object-scan-line-duotone (`solar-object-scan-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736object-scan-line-duotone
 - object-scan-linear (`solar-object-scan-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736object-scan-linear
 - object-scan-outline (`solar-object-scan-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736object-scan-outline
@@ -11170,11 +11170,13 @@
 - transfer-horizontal-bold-duotone (`solar-transfer-horizontal-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-horizontal-bold-duotone
 - transfer-horizontal-broken (`solar-transfer-horizontal-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-horizontal-broken
 - transfer-horizontal-line-duotone (`solar-transfer-horizontal-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-horizontal-line-duotone
+- transfer-horizontal-linear (`solar-transfer-horizontal-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-horizontal-linear
 - transfer-horizontal-outline (`solar-transfer-horizontal-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-horizontal-outline
 - transfer-vertical-bold (`solar-transfer-vertical-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-vertical-bold
 - transfer-vertical-bold-duotone (`solar-transfer-vertical-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-vertical-bold-duotone
 - transfer-vertical-broken (`solar-transfer-vertical-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-vertical-broken
 - transfer-vertical-line-duotone (`solar-transfer-vertical-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-vertical-line-duotone
+- transfer-vertical-linear (`solar-transfer-vertical-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-vertical-linear
 - transfer-vertical-outline (`solar-transfer-vertical-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736transfer-vertical-outline
 - rounded-magnifer-broken (`solar-rounded-magnifer-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736rounded-magnifer-broken
 - rounded-magnifer-bug-broken (`solar-rounded-magnifer-bug-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736rounded-magnifer-bug-broken
@@ -12034,10 +12036,10 @@
 - star-rainbow-broken (`solar-star-rainbow-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-rainbow-broken
 - star-rainbow-line-duotone (`solar-star-rainbow-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-rainbow-line-duotone
 - star-rainbow-linear (`solar-star-rainbow-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-rainbow-linear
-- star-ring-bold (`solar-star-ring-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-ring-bold
 - star-rainbow-outline (`solar-star-rainbow-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-rainbow-outline
-- star-ring-broken (`solar-star-ring-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-ring-broken
+- star-ring-bold (`solar-star-ring-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-ring-bold
 - star-ring-bold-duotone (`solar-star-ring-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-ring-bold-duotone
+- star-ring-broken (`solar-star-ring-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-ring-broken
 - star-ring-line-duotone (`solar-star-ring-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-ring-line-duotone
 - star-ring-linear (`solar-star-ring-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-ring-linear
 - star-ring-outline (`solar-star-ring-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736star-ring-outline
@@ -12245,7 +12247,6 @@
 - suspension-cross-outline (`solar-suspension-cross-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736suspension-cross-outline
 - suspension-line-duotone (`solar-suspension-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736suspension-line-duotone
 - suspension-linear (`solar-suspension-linear`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736suspension-linear
-- suspension-outline (`solar-suspension-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736suspension-outline
 - swimming-bold (`solar-swimming-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736swimming-bold
 - swimming-bold-duotone (`solar-swimming-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736swimming-bold-duotone
 - swimming-broken (`solar-swimming-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736swimming-broken
@@ -12261,6 +12262,7 @@
 - t-shirt-bold (`solar-t-shirt-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736t-shirt-bold
 - t-shirt-bold-duotone (`solar-t-shirt-bold-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736t-shirt-bold-duotone
 - t-shirt-broken (`solar-t-shirt-broken`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736t-shirt-broken
+- suspension-outline (`solar-suspension-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736suspension-outline
 - t-shirt-line-duotone (`solar-t-shirt-line-duotone`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736t-shirt-line-duotone
 - t-shirt-outline (`solar-t-shirt-outline`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736t-shirt-outline
 - tablet-bold (`solar-tablet-bold`) — CC-BY-4.0 — 来源：https://www.figma.com/community/file/1166831539721848736tablet-bold
